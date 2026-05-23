@@ -1,0 +1,790 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|d:\\\u0111\u1ED3 \u00E1n website\\aero cinema\\aero cinema booking\\aero cinema booking\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\thanhvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\thanhvien.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\dieukhoanchung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\dieukhoanchung.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\dichvu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\dichvu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\uudaichitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\uudaichitiet.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\uudai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\uudai.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\lienhe.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\movies\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\showtimes\\cinemadetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\showtimes\\cinemadetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\controllers\\showtimescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\controllers\\showtimescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\showtimes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\showtimes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\app_start\\filterconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\showtime.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\controllers\\moviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\gioithieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\gioithieu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\chinhsachthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\chinhsachthanhtoan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\chinhsachbaomat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\chinhsachbaomat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\cauhoithuonggap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\cauhoithuonggap.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\_staticpagecss.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\_staticpagecss.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\home\\_staticsidemenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\home\\_staticsidemenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\bookings\\mytickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\bookings\\mytickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\bookings\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\bookings\\success.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\bookings\\selectseats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\bookings\\selectseats.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\movies\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\migrations\\202605190924349_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\migrations\\202605190924349_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\cinemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\cinemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\views\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\moviegenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\moviegenre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\aero cinema booking\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51929C7B-21FA-4A18-9F3E-19218AE7F0A5}|AERO CINEMA BOOKING\\AERO CINEMA BOOKING.csproj|solutionrelative:aero cinema booking\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Web.config",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Web.config",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Web.config",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-22T12:31:54.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAAACkBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:29:09.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAkwLwBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:32:05.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\User.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\User.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA7wBgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:11:55.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAKgBAAAAAAAAAAAkwLoBAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:32:21.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAKUBAAAAAAAAAAAkwLMBAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T13:42:32.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKoCAAAAAAAAAAAkwMUCAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:02:56.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UuDai.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\UuDai.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\UuDai.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\UuDai.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\UuDai.cshtml",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAkwK0AAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T13:03:23.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ThanhVien.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\ThanhVien.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\ThanhVien.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\ThanhVien.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\ThanhVien.cshtml",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAUwLoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T13:35:36.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAawHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:02:51.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAQwF0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:27:43.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ShowtimesController.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\ShowtimesController.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Controllers\\ShowtimesController.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\ShowtimesController.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Controllers\\ShowtimesController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwEgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:28:42.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DieuKhoanChung.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\DieuKhoanChung.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\DieuKhoanChung.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\DieuKhoanChung.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\DieuKhoanChung.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:10:30.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DichVu.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\DichVu.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\DichVu.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\DichVu.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\DichVu.cshtml",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAUwB0BAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T13:30:50.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAO4CAAAAAAAAAAArwDQDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:26:39.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UuDaiChiTiet.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\UuDaiChiTiet.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\UuDaiChiTiet.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\UuDaiChiTiet.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\UuDaiChiTiet.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T13:20:27.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LienHe.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\LienHe.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\LienHe.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\LienHe.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\LienHe.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABkAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:05:44.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CinemaDetail.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Showtimes\\CinemaDetail.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Showtimes\\CinemaDetail.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Showtimes\\CinemaDetail.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Showtimes\\CinemaDetail.cshtml",
+              "ViewState": "AgIAAEQCAAAAAAAAAAAkwFoCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:27:17.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Movies\\Index.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Movies\\Index.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Movies\\Index.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Movies\\Index.cshtml",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAUwMkAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:32:39.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ChinhSachBaoMat.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\ChinhSachBaoMat.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\ChinhSachBaoMat.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\ChinhSachBaoMat.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\ChinhSachBaoMat.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:13:30.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Showtimes\\Index.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Showtimes\\Index.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Showtimes\\Index.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Showtimes\\Index.cshtml",
+              "ViewState": "AgIAALgAAAAAAAAAAAAUwOQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:23:46.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Showtime.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Showtime.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Showtime.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Showtime.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Showtime.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowBkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:13:33.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FilterConfig.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\App_Start\\FilterConfig.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\App_Start\\FilterConfig.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\App_Start\\FilterConfig.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\App_Start\\FilterConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T10:42:46.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Enums.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Enums.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:08:58.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MoviesController.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\MoviesController.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Controllers\\MoviesController.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\MoviesController.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Controllers\\MoviesController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAqwF0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:28:30.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:29:24.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "GioiThieu.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\GioiThieu.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\GioiThieu.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\GioiThieu.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\GioiThieu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:02:11.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ChinhSachThanhToan.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\ChinhSachThanhToan.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\ChinhSachThanhToan.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\ChinhSachThanhToan.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\ChinhSachThanhToan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:10:55.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CauHoiThuongGap.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\CauHoiThuongGap.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\CauHoiThuongGap.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\CauHoiThuongGap.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\CauHoiThuongGap.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:11:11.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_StaticPageCss.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\_StaticPageCss.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\_StaticPageCss.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\_StaticPageCss.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\_StaticPageCss.cshtml",
+              "ViewState": "AgIAABkBAAAAAAAAAAAAABkBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:09:06.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_StaticSideMenu.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\_StaticSideMenu.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Home\\_StaticSideMenu.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Home\\_StaticSideMenu.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Home\\_StaticSideMenu.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T10:09:37.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Success.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Bookings\\Success.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Bookings\\Success.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Bookings\\Success.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Bookings\\Success.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAUwGMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:33:26.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MyTickets.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Bookings\\MyTickets.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Bookings\\MyTickets.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Bookings\\MyTickets.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Bookings\\MyTickets.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAUwEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:33:38.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Movies\\Details.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Movies\\Details.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Movies\\Details.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Movies\\Details.cshtml",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAUwIgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:32:56.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "SelectSeats.cshtml",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Bookings\\SelectSeats.cshtml",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Bookings\\SelectSeats.cshtml",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Bookings\\SelectSeats.cshtml",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Bookings\\SelectSeats.cshtml",
+              "ViewState": "AgIAAKwAAAAAAAAAAAAUwMQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T09:33:11.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Controllers\\BookingsController.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAqwOYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:28:54.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "202605190924349_InitialCreate.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Migrations\\202605190924349_InitialCreate.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Migrations\\202605190924349_InitialCreate.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Migrations\\202605190924349_InitialCreate.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Migrations\\202605190924349_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:24:47.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:24:08.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CinemaDbContext.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\CinemaDbContext.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\CinemaDbContext.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\CinemaDbContext.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\CinemaDbContext.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAawEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:14:25.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Payment.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Payment.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:14:14.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Web.config",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Views\\Web.config",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Views\\Web.config",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Views\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-19T09:17:11.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BookingDetail.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\BookingDetail.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\BookingDetail.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\BookingDetail.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\BookingDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:13:59.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Booking.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Booking.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Booking.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA8wBoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:13:48.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Seat.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Seat.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:13:22.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Room.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Room.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:13:12.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MovieGenre.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\MovieGenre.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\MovieGenre.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\MovieGenre.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\MovieGenre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:12:52.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Genre.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Genre.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:12:40.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "AERO CINEMA BOOKING\\Models\\Movie.cs",
+              "ToolTip": "D:\\\u0110\u1ED2 \u00C1N WEBSITE\\AERO CINEMA\\AERO CINEMA BOOKING\\AERO CINEMA BOOKING\\Models\\Movie.cs",
+              "RelativeToolTip": "AERO CINEMA BOOKING\\Models\\Movie.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T09:12:29.823Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

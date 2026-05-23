@@ -1,0 +1,724 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>@ViewBag.Title - AERO Cinema</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900&display=swap" rel="stylesheet" />
+
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+        }
+
+        body {
+            font-family: 'Montserrat', Arial, sans-serif;
+            color: #ffffff;
+            background: radial-gradient(circle at top, rgba(60, 60, 70, .25), rgba(0, 0, 0, .96)), url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=80");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+            a:hover,
+            a:focus {
+                text-decoration: none;
+                color: inherit;
+            }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* KHUNG WEB 750PX */
+
+        .site-frame {
+            width: 100%;
+            max-width: 750px;
+            margin: 0 auto;
+            background: #242527;
+            min-height: 100vh;
+            box-shadow: 0 0 35px rgba(0, 0, 0, .75);
+            overflow: visible;
+        }
+
+        .site-inner {
+            width: 88%;
+            max-width: 660px;
+            margin: 0 auto;
+        }
+
+        /* HEADER TOP */
+
+        .top-header {
+            height: 42px;
+            background: linear-gradient(#2c2d30, #151517);
+            display: flex;
+            align-items: center;
+        }
+
+        .top-header-grid {
+            width: 88%;
+            max-width: 660px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 95px 1fr 135px 32px;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            color: #ff2b18;
+            font-size: 15px;
+            font-weight: 900;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+            white-space: nowrap;
+        }
+
+            .logo:hover {
+                color: #ff2b18;
+            }
+
+        .logo-mark {
+            width: 27px;
+            height: 22px;
+            margin-right: 4px;
+            background: linear-gradient(135deg, #ffe53d, #ff2b18);
+            border-radius: 5px;
+            color: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            font-weight: 900;
+            transform: skew(-10deg);
+            box-shadow: 0 0 8px rgba(255, 43, 24, .4);
+        }
+
+        .logo span {
+            color: #ffffff;
+        }
+
+        .search-box {
+            height: 26px;
+            background: #f2f2f2;
+            border-radius: 3px;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 30px;
+        }
+
+            .search-box input {
+                border: 0;
+                outline: 0;
+                padding: 0 8px;
+                background: #f2f2f2;
+                color: #333333;
+                font-size: 9.5px;
+                font-weight: 500;
+                letter-spacing: .2px;
+            }
+
+                .search-box input::placeholder {
+                    color: #777777;
+                }
+
+            .search-box button {
+                border: 0;
+                outline: 0;
+                background: #f2f2f2;
+                color: #111111;
+                font-size: 13px;
+                cursor: pointer;
+                transition: .2s;
+            }
+
+                .search-box button:hover {
+                    background: #ffffff;
+                    color: #cf000b;
+                }
+
+        .login-area {
+            color: #cfcfcf;
+            font-size: 9.5px;
+            font-weight: 600;
+            white-space: nowrap;
+            letter-spacing: .3px;
+        }
+
+            .login-area a:hover {
+                color: #ffffff;
+            }
+
+        .lang {
+            color: #dddddd;
+            font-size: 9.5px;
+            font-weight: 700;
+            text-align: right;
+            letter-spacing: .4px;
+        }
+
+        /* NAV */
+
+        .main-nav {
+            height: 34px;
+            background: #cf000b;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 3px 0 rgba(0, 0, 0, .25);
+            position: relative;
+            z-index: 999;
+        }
+
+        .main-nav-inner {
+            width: 88%;
+            max-width: 660px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            overflow: visible;
+        }
+
+        .main-nav a {
+            height: 34px;
+            padding: 0 6px;
+            display: flex;
+            align-items: center;
+            color: #ffffff;
+            font-size: 9.5px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            border-bottom: 3px solid transparent;
+            transition: .2s;
+            white-space: nowrap;
+        }
+
+            .main-nav a:hover,
+            .main-nav a.active {
+                background: rgba(0, 0, 0, .14);
+                border-bottom-color: #ffe53d;
+            }
+
+        /* DROPDOWN CỤM RẠP */
+
+        .nav-item {
+            position: relative;
+            height: 34px;
+            display: flex;
+            align-items: center;
+        }
+
+            .nav-item > a {
+                height: 34px;
+            }
+
+        .cinema-dropdown {
+            position: absolute;
+            top: 34px;
+            left: 0;
+            min-width: 155px;
+            background: #2f3036;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, .55);
+            padding: 7px 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(8px);
+            transition: .18s ease;
+            z-index: 99999;
+        }
+
+            .cinema-dropdown::before {
+                content: "";
+                position: absolute;
+                top: -7px;
+                left: 24px;
+                width: 0;
+                height: 0;
+                border-left: 7px solid transparent;
+                border-right: 7px solid transparent;
+                border-bottom: 7px solid #2f3036;
+            }
+
+            .cinema-dropdown a {
+                height: auto;
+                display: block;
+                padding: 8px 13px;
+                color: #cfcfcf;
+                font-size: 9.5px;
+                font-weight: 600;
+                letter-spacing: .4px;
+                text-transform: none;
+                border-bottom: 0;
+                white-space: nowrap;
+                background: transparent;
+            }
+
+                .cinema-dropdown a:hover {
+                    background: #3d3e46;
+                    color: #ffffff;
+                    border-bottom: 0;
+                    padding-left: 17px;
+                }
+
+        .nav-item:hover .cinema-dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .nav-item:hover > a {
+            background: rgba(0, 0, 0, .14);
+            border-bottom-color: #ffe53d;
+        }
+
+        main {
+            min-height: 480px;
+            background: #242527;
+        }
+
+        /* COMMON */
+
+        .section-title-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+            .section-title-line::before,
+            .section-title-line::after {
+                content: "";
+                height: 7px;
+                flex: 1;
+                max-width: 200px;
+                border-top: 2px solid #737373;
+                border-bottom: 2px solid #737373;
+                opacity: .75;
+            }
+
+            .section-title-line h2 {
+                margin: 0;
+                color: #ffffff;
+                font-size: 16px;
+                font-weight: 600;
+                letter-spacing: 2.5px;
+                text-transform: uppercase;
+                white-space: nowrap;
+            }
+
+                .section-title-line h2 span {
+                    color: #aaaaaa;
+                }
+
+        .btn-red {
+            min-height: 30px;
+            padding: 6px 14px;
+            background: #e82719;
+            color: #ffffff;
+            border: 0;
+            border-radius: 4px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+            .btn-red:hover {
+                background: #bf160d;
+                color: #ffffff;
+            }
+
+        /* FOOTER */
+
+        .footer {
+            background: #151515;
+            padding: 30px 0 18px;
+            color: #cfcfcf;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.05fr 1.05fr 1.35fr;
+            gap: 20px;
+            align-items: start;
+        }
+
+        .footer-title {
+            color: #e00010;
+            font-size: 10.5px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .footer-link {
+            display: block;
+            color: #cfcfcf;
+            font-size: 9.5px;
+            letter-spacing: .8px;
+            margin-bottom: 7px;
+            line-height: 1.35;
+        }
+
+            .footer-link:hover {
+                color: #ffffff;
+            }
+
+        .socials {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .social-circle {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: #2d5ca8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 900;
+            color: #fff;
+        }
+
+            .social-circle.youtube {
+                background: #e00010;
+            }
+
+        .payment-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 54px);
+            gap: 14px 16px;
+            align-items: center;
+            margin-bottom: 18px;
+        }
+
+        .payment-logo {
+            width: 54px;
+            height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            .payment-logo img {
+                max-width: 100%;
+                max-height: 44px;
+                object-fit: contain;
+                display: block;
+                transition: .2s;
+            }
+
+            .payment-logo:hover img {
+                transform: translateY(-2px) scale(1.04);
+                filter: brightness(1.1);
+            }
+
+        .footer-contact {
+            color: #d7d7d7;
+            font-size: 9.5px;
+            line-height: 1.65;
+            letter-spacing: .6px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #333333;
+            margin-top: 26px;
+            padding-top: 12px;
+            text-align: center;
+            color: #bdbdbd;
+            font-size: 9px;
+            letter-spacing: 2.5px;
+        }
+
+        /* RESPONSIVE */
+
+        @@media (max-width: 991px) {
+            .site-frame {
+                max-width: 100%;
+            }
+
+            .top-header {
+                height: auto;
+                padding: 12px 0;
+            }
+
+            .top-header-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .logo {
+                justify-content: center;
+                font-size: 20px;
+            }
+
+            .logo-mark {
+                width: 34px;
+                height: 27px;
+                font-size: 19px;
+            }
+
+            .search-box {
+                height: 34px;
+            }
+
+                .search-box input {
+                    font-size: 12px;
+                }
+
+            .login-area,
+            .lang {
+                text-align: center;
+                font-size: 12px;
+            }
+
+            .main-nav {
+                height: auto;
+            }
+
+            .main-nav-inner {
+                overflow-x: auto;
+                justify-content: flex-start;
+            }
+
+            .main-nav a,
+            .nav-item > a {
+                height: 42px;
+                font-size: 12px;
+                letter-spacing: 2px;
+                flex: 0 0 auto;
+                padding: 0 12px;
+            }
+
+            .nav-item {
+                height: 42px;
+                flex: 0 0 auto;
+            }
+
+            .cinema-dropdown {
+                top: 42px;
+                left: 0;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .footer-title {
+                font-size: 13px;
+            }
+
+            .footer-link,
+            .footer-contact {
+                font-size: 12px;
+            }
+
+            .payment-grid {
+                grid-template-columns: repeat(3, 64px);
+                gap: 16px;
+            }
+
+            .payment-logo {
+                width: 64px;
+                height: 52px;
+            }
+
+                .payment-logo img {
+                    max-height: 52px;
+                }
+
+            .footer-bottom {
+                letter-spacing: 2px;
+                line-height: 1.7;
+            }
+        }
+
+        @@media (max-width: 575px) {
+            .site-inner,
+            .top-header-grid,
+            .main-nav-inner {
+                width: 92%;
+            }
+
+            .section-title-line h2 {
+                font-size: 17px;
+                letter-spacing: 2px;
+            }
+
+            .section-title-line::before,
+            .section-title-line::after {
+                max-width: 36px;
+            }
+
+            .payment-grid {
+                grid-template-columns: repeat(2, 64px);
+            }
+        }
+    </style>
+
+    @RenderSection("styles", required: false)
+</head>
+
+<body>
+    <div class="site-frame">
+        <header>
+            <div class="top-header">
+                <div class="top-header-grid">
+                    <a href="@Url.Action("Index", "Home")" class="logo">
+                        <div class="logo-mark">D</div>
+                        AERO<span>CINE</span>
+                    </a>
+
+                    <form class="search-box" action="@Url.Action("Index", "Movies")" method="get">
+                        <input type="text" name="keyword" placeholder="Tìm tên phim, diễn viên, đạo diễn..." />
+                        <button type="submit">⌕</button>
+                    </form>
+
+                    <div class="login-area">
+                        @if (Session["UserId"] == null)
+                        {
+                            <span>♟ </span>
+                            <a href="@Url.Action("Login", "Account")">Đăng nhập</a>
+                            <span> | </span>
+                            <a href="@Url.Action("Register", "Account")">Đăng ký</a>
+                        }
+                        else
+                        {
+                            <span>♟ </span>
+                            <a href="@Url.Action("Profile", "Account")">@Session["FullName"]</a>
+                            <span> | </span>
+                            <a href="@Url.Action("Logout", "Account")">Đăng xuất</a>
+                        }
+                    </div>
+
+                    <div class="lang">VI</div>
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <div class="main-nav-inner">
+                    <a href="@Url.RouteUrl("LichChieu")">Lịch chiếu</a>
+
+                    <a href="@Url.Action("Index", "Movies")">Phim</a>
+
+                    <div class="nav-item">
+                        <a href="@Url.RouteUrl("LichChieu")">Cụm rạp</a>
+
+                        <div class="cinema-dropdown">
+                            <a href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-ben-thanh-2" })">DCINE Bến Thành</a>
+                            <a href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-soc-trang" })">DCINE Sóc Trăng</a>
+                            <a href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-quy-nhon" })">DCINE Quy Nhơn</a>
+                            <a href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-bac-lieu" })">DCINE Bạc Liêu</a>
+                            <a href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-hong-ngu" })">DCINE Hồng Ngự</a>
+                        </div>
+                    </div>
+
+                    <a href="@Url.RouteUrl("UuDai")">Ưu đãi</a>
+                    <a href="@Url.RouteUrl("DichVu")">Dịch vụ</a>
+                    <a href="@Url.RouteUrl("ThanhVien")">Thành viên</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            @RenderBody()
+        </main>
+
+        <footer class="footer">
+            <div class="site-inner">
+                <div class="footer-grid">
+                    <div>
+                        <div class="footer-title">Về AERO CINE</div>
+
+                        <a href="@Url.RouteUrl("GioiThieu")" class="footer-link">» Giới thiệu</a>
+                        <a href="@Url.RouteUrl("LienHe")" class="footer-link">» Liên hệ</a>
+                        <a href="@Url.RouteUrl("CauHoiThuongGap")" class="footer-link">» Các câu hỏi thường gặp</a>
+
+                        <div class="footer-title" style="margin-top:22px;">Kết nối với chúng tôi</div>
+
+                        <div class="socials">
+                            <a href="https://www.facebook.com/Please.respond.to.my.question" class="social-circle">f</a>
+                            <a href="#" class="social-circle youtube">▶</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="footer-title">Điều khoản sử dụng</div>
+
+                        <a href="@Url.RouteUrl("DieuKhoanChung")" class="footer-link">» Điều khoản chung</a>
+                        <a href="@Url.RouteUrl("ChinhSachThanhToan")" class="footer-link">» Chính sách thanh toán</a>
+                        <a href="@Url.RouteUrl("ChinhSachBaoMat")" class="footer-link">» Chính sách bảo mật</a>
+                    </div>
+
+                    <div>
+                        <div class="footer-title">Hình thức thanh toán</div>
+
+                        <div class="payment-grid">
+                            <div class="payment-logo">
+                                <img src="@Url.Content("~/Content/images/payment/atm.png")" alt="ATM" />
+                            </div>
+
+                            <div class="payment-logo">
+                                <img src="@Url.Content("~/Content/images/payment/momo.png")" alt="MoMo" />
+                            </div>
+
+                            <div class="payment-logo">
+                                <img src="@Url.Content("~/Content/images/payment/viettel-pay.png")" alt="Viettel Pay" />
+                            </div>
+                        </div>
+
+                        <div class="footer-title">Chăm sóc khách hàng</div>
+
+                        <div class="footer-contact">
+                            Hotline: 037 905 2767<br />
+                            Giờ làm việc: 8:00 - 22:00<br />
+                            Email hỗ trợ: hnam12042006@gmail.com
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    @DateTime.Now.Year © AERO CINE. ALL RIGHTS RESERVED.
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

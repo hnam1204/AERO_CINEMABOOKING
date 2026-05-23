@@ -1,0 +1,405 @@
+﻿@{
+    ViewBag.Title = "Dịch vụ";
+}
+
+<style>
+    .service-page {
+        background: #f4f4f4;
+        color: #111;
+        padding: 18px 0 34px;
+        min-height: 620px;
+    }
+
+    .service-wrap {
+        width: 88%;
+        max-width: 660px;
+        margin: 0 auto;
+    }
+
+    .service-tabs {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        margin-bottom: 18px;
+    }
+
+    .service-tab {
+        height: 34px;
+        border: 0;
+        outline: none;
+        background: #e6e6e6;
+        color: #222;
+        font-size: 9.5px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        cursor: pointer;
+        border-top: 2px solid transparent;
+        transition: .2s;
+    }
+
+        .service-tab:hover,
+        .service-tab.active {
+            background: #eeeeee;
+            color: #e82719;
+            border-top-color: #e82719;
+        }
+
+    .service-content {
+        display: none;
+    }
+
+        .service-content.active {
+            display: block;
+        }
+
+    .service-main {
+        display: grid;
+        grid-template-columns: 1fr 258px;
+        gap: 18px;
+        align-items: start;
+    }
+
+    .service-text {
+        color: #111;
+        font-size: 10.2px;
+        line-height: 1.7;
+        letter-spacing: .5px;
+        font-weight: 500;
+    }
+
+        .service-text p {
+            margin: 0 0 10px;
+        }
+
+        .service-text strong {
+            font-weight: 800;
+        }
+
+        .service-text .orange-title {
+            color: #ff6a00;
+            font-size: 10.5px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin: 12px 0 6px;
+        }
+
+        .service-text ul {
+            margin: 0 0 12px 18px;
+            padding: 0;
+        }
+
+        .service-text li {
+            margin-bottom: 5px;
+        }
+
+        .service-text em {
+            font-style: italic;
+        }
+
+    .service-line {
+        border-top: 1px dashed #888;
+        margin: 10px 0;
+    }
+
+    .service-image {
+        background: #111;
+        overflow: hidden;
+    }
+
+        .service-image img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+
+    .contact-title {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin: 24px 0 22px;
+        color: #222;
+        font-size: 18px;
+        font-weight: 400;
+        letter-spacing: 4px;
+        text-transform: uppercase;
+    }
+
+        .contact-title::before,
+        .contact-title::after {
+            content: "";
+            height: 5px;
+            flex: 1;
+            border-top: 1px solid #dddddd;
+            border-bottom: 1px solid #dddddd;
+        }
+
+    .service-form {
+        display: grid;
+        grid-template-columns: 95px 1fr;
+        gap: 12px 16px;
+        align-items: center;
+    }
+
+        .service-form label {
+            color: #111;
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: .4px;
+        }
+
+            .service-form label span {
+                color: #ff0000;
+                font-weight: 800;
+            }
+
+        .service-form input,
+        .service-form textarea {
+            width: 100%;
+            border: 1px solid #cfcfcf;
+            background: #fff;
+            color: #333;
+            outline: none;
+            font-size: 10.5px;
+            padding: 0 10px;
+            font-family: inherit;
+        }
+
+        .service-form input {
+            height: 28px;
+        }
+
+        .service-form textarea {
+            height: 46px;
+            resize: vertical;
+            padding-top: 8px;
+        }
+
+            .service-form input:focus,
+            .service-form textarea:focus {
+                border-color: #e82719;
+                box-shadow: 0 0 0 2px rgba(232, 39, 25, .08);
+            }
+
+    .service-submit-row {
+        grid-column: 1 / -1;
+        padding-left: 0;
+    }
+
+    .service-submit {
+        width: 110px;
+        height: 28px;
+        border: 0;
+        background: #e82719;
+        color: #fff;
+        font-size: 10.5px;
+        font-weight: 800;
+        letter-spacing: .7px;
+        cursor: pointer;
+        transition: .2s;
+    }
+
+        .service-submit:hover {
+            background: #bf160d;
+        }
+
+    @@media (max-width: 767px) {
+        .service-tabs {
+            grid-template-columns: 1fr;
+        }
+
+        .service-main {
+            grid-template-columns: 1fr;
+        }
+
+        .service-image {
+            max-width: 330px;
+            margin: 0 auto;
+        }
+
+        .service-form {
+            grid-template-columns: 1fr;
+            gap: 7px;
+        }
+    }
+</style>
+
+<section class="service-page">
+    <div class="service-wrap">
+        <div class="service-tabs">
+            <button type="button" class="service-tab active" data-target="group-ticket">Mua vé nhóm</button>
+            <button type="button" class="service-tab" data-target="rent-cinema">Thuê rạp / sự kiện</button>
+            <button type="button" class="service-tab" data-target="gift-ticket">Vé quà tặng</button>
+        </div>
+
+        <!-- TAB 1: MUA VÉ NHÓM -->
+        <div class="service-content active" id="group-ticket">
+            <div class="service-main">
+                <div class="service-text">
+                    <p>
+                        Đi xem phim không chỉ là trải nghiệm giải trí, mà còn là cách gắn kết bạn bè,
+                        đồng nghiệp và tập thể. Với dịch vụ <strong>mua vé nhóm tại AERO CINE</strong>,
+                        bạn và nhóm của mình sẽ được hưởng nhiều ưu đãi hấp dẫn cùng chỗ ngồi đẹp.
+                    </p>
+
+                    <div class="service-line"></div>
+
+                    <div class="orange-title">Ưu đãi khi mua vé nhóm tại AERO CINE</div>
+
+                    <ul>
+                        <li><strong>Giá vé giảm sâu</strong> khi mua theo số lượng lớn.</li>
+                        <li><strong>Chỗ ngồi liền kề</strong> để cả nhóm cùng thưởng thức phim bên nhau.</li>
+                        <li><strong>Đặt trước thuận tiện</strong>, đảm bảo suất chiếu theo nhu cầu.</li>
+                        <li><strong>Trải nghiệm trọn vẹn</strong> với hệ thống âm thanh - hình ảnh chuẩn chiếu phim.</li>
+                    </ul>
+
+                    <div class="service-line"></div>
+
+                    <div class="orange-title">Mua vé nhóm phù hợp cho ai?</div>
+
+                    <p>Dịch vụ mua vé nhóm tại AERO CINE đặc biệt thích hợp cho:</p>
+
+                    <ul>
+                        <li><strong>Doanh nghiệp:</strong> tổ chức buổi xem phim cho nhân viên, đối tác hoặc khách hàng.</li>
+                        <li><strong>Trường học:</strong> hoạt động ngoại khóa ý nghĩa cho học sinh - sinh viên.</li>
+                        <li><strong>Câu lạc bộ, tổ chức:</strong> tạo cơ hội gắn kết thành viên.</li>
+                        <li><strong>Nhóm bạn, gia đình lớn:</strong> tận hưởng những khoảnh khắc giải trí chung.</li>
+                    </ul>
+
+                    <p>
+                        <strong style="color:#e82719;">Lưu ý:</strong>
+                        Khi đặt vé nhóm, số lượng tối thiểu áp dụng là <strong>24 ghế</strong>
+                        đối với rạp Cine De Luxe và <strong>64 ghế</strong> đối với các phòng chiếu khác.
+                    </p>
+                </div>
+
+                <div class="service-image">
+                    <img src="@Url.Content("~/Content/images/service/service1.png")" alt="Mua vé nhóm" />
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: THUÊ RẠP / SỰ KIỆN -->
+        <div class="service-content" id="rent-cinema">
+            <div class="service-main">
+                <div class="service-text">
+                    <p>
+                        Bạn đang tìm một địa điểm ấm cúng, chuyên nghiệp để tổ chức sự kiện?
+                        <strong>AERO CINE cung cấp dịch vụ thuê rạp và sự kiện</strong> phù hợp cho nhiều nhu cầu khác nhau.
+                    </p>
+
+                    <div class="service-line"></div>
+
+                    <div class="orange-title">AERO CINE - Nơi gắn bó cùng nhiều sự kiện điện ảnh</div>
+
+                    <p>
+                        Trong nhiều năm qua, AERO CINE đã đồng hành cùng các chương trình điện ảnh trong
+                        và ngoài nước, trở thành điểm hẹn quen thuộc của khán giả và giới làm phim.
+                    </p>
+
+                    <ul>
+                        <li><em>Liên hoan phim Tài liệu Châu Âu - Việt Nam</em></li>
+                        <li><em>Liên hoan phim Tình yêu Wallonie-Bruxelles</em></li>
+                        <li><em>Điểm hẹn điện ảnh Pháp</em></li>
+                        <li><em>Liên hoan phim Pháp ngữ</em></li>
+                        <li><em>Liên hoan phim Ý</em></li>
+                    </ul>
+
+                    <div class="service-line"></div>
+
+                    <div class="orange-title">Vì sao nên chọn AERO CINE để tổ chức sự kiện?</div>
+
+                    <ul>
+                        <li><strong>Trang thiết bị đầy đủ:</strong> màn hình lớn, hệ thống âm thanh - ánh sáng chuẩn chiếu phim.</li>
+                        <li><strong>Đội ngũ hỗ trợ tận tình:</strong> luôn đồng hành từ khâu chuẩn bị đến khi sự kiện diễn ra.</li>
+                        <li><strong>Vị trí thuận tiện:</strong> nằm ngay trung tâm, dễ dàng kết nối.</li>
+                        <li><strong>Dịch vụ linh hoạt:</strong> đáp ứng nhiều nhu cầu tổ chức khác nhau.</li>
+                    </ul>
+                </div>
+
+                <div class="service-image">
+                    <img src="@Url.Content("~/Content/images/service/service2.png")" alt="Thuê rạp sự kiện" />
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 3: VÉ QUÀ TẶNG -->
+        <div class="service-content" id="gift-ticket">
+            <div class="service-main">
+                <div class="service-text">
+                    <p>
+                        Bạn đang tìm một món quà tinh tế, vừa thiết thực vừa mang lại trải nghiệm khó quên?
+                        <strong>Vé quà tặng AERO CINE</strong> chính là lựa chọn không thể bỏ qua.
+                    </p>
+
+                    <div class="service-line"></div>
+
+                    <div class="orange-title">Vì sao chọn vé quà tặng AERO CINE?</div>
+
+                    <ul>
+                        <li><strong>Dễ dàng và linh hoạt:</strong> người nhận có thể sử dụng để xem bất kỳ bộ phim nào đang chiếu.</li>
+                        <li><strong>Trải nghiệm điện ảnh trọn vẹn:</strong> màn ảnh rộng, âm thanh sống động, không gian rạp phim ấm cúng.</li>
+                        <li><strong>Phù hợp cho mọi đối tượng:</strong> bạn bè, gia đình, khách hàng, đối tác.</li>
+                        <li><strong>Món quà tinh tế:</strong> thay cho lời chúc ý nghĩa trong sinh nhật, kỷ niệm, lễ tết hoặc dịp tri ân.</li>
+                    </ul>
+
+                    <div class="service-line"></div>
+
+                    <div class="orange-title">Cách mua vé quà tặng</div>
+
+                    <ul>
+                        <li>Có thể mua trực tiếp tại các chi nhánh của rạp AERO CINE hoặc liên hệ qua hotline/website.</li>
+                        <li>Nhiều mệnh giá khác nhau, linh hoạt cho nhu cầu tặng quà.</li>
+                        <li>Hạn sử dụng rõ ràng, thuận tiện cho người được tặng lựa chọn suất chiếu.</li>
+                    </ul>
+                </div>
+
+                <div class="service-image">
+                    <img src="@Url.Content("~/Content/images/service/service3.png")" alt="Vé quà tặng" />
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-title">Liên hệ ngay</div>
+
+        <form class="service-form" action="#" method="post">
+            <label>Họ Tên <span>(*)</span></label>
+            <input type="text" name="FullName" placeholder="Họ Tên" />
+
+            <label>Email <span>(*)</span></label>
+            <input type="email" name="Email" placeholder="Email" />
+
+            <label>Số điện thoại <span>(*)</span></label>
+            <input type="text" name="Phone" placeholder="Số điện thoại" />
+
+            <label>Công ty nếu có</label>
+            <input type="text" name="Company" placeholder="Công ty (nếu có)" />
+
+            <label>Ghi chú</label>
+            <textarea name="Note" placeholder="Ghi chú"></textarea>
+
+            <div class="service-submit-row">
+                <button type="submit" class="service-submit">Gửi</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+@section scripts {
+    <script>
+        $(document).ready(function () {
+            $('.service-tab').on('click', function () {
+                var target = $(this).data('target');
+
+                $('.service-tab').removeClass('active');
+                $(this).addClass('active');
+
+                $('.service-content').removeClass('active');
+                $('#' + target).addClass('active');
+            });
+        });
+    </script>
+}

@@ -1,0 +1,67 @@
+﻿@{
+    ViewBag.Title = "Liên hệ";
+    ViewBag.ActivePage = "LienHe";
+}
+
+@Html.Partial("_StaticPageCss")
+
+<section class="static-page">
+    <div class="static-wrap">
+        @Html.Partial("_StaticSideMenu")
+
+        <div class="map-box">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.737211042563!2d106.48010671012774!3d10.831411458133536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310ad500400c1d7d%3A0xd0c0bc13741b32a1!2zTmjDoCBNYXkgVGhhbmggVHLDumM!5e0!3m2!1svi!2s!4v1779185669252!5m2!1svi!2s"
+                    loading="lazy"
+                    allowfullscreen=""
+                    referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+            <div class="contact-content-grid">
+                <div class="contact-info">
+                    <h3>Chăm sóc khách hàng</h3>
+
+                    <div class="contact-info-group">
+                        Hotline Bến Thành: <strong>086 876 0420</strong><br />
+                        Hotline Sóc Trăng: <strong>02993 895 888</strong>
+                    </div>
+
+                    <div class="contact-info-group">
+                        Giờ làm việc: <strong>8:00 - 22:00</strong>
+                    </div>
+
+                    <div class="contact-info-group">
+                        Email hỗ trợ: <strong>info@aerocine.vn</strong>
+                    </div>
+
+                    <h3 style="margin-top: 12px;">Liên hệ hợp tác</h3>
+
+                    <div class="contact-info-group">
+                        Email hỗ trợ: <strong>business@aerocine.vn</strong>
+                    </div>
+                </div>
+
+                <div class="contact-form-box">
+                    <h3>Liên Hệ!</h3>
+
+                    @if (TempData["Success"] != null)
+                    {
+                        <div style="background:#d4edda;color:#155724;padding:10px;margin-bottom:12px;">
+                            @TempData["Success"]
+                        </div>
+                    }
+
+                    @using (Html.BeginForm("LienHe", "Home", FormMethod.Post, new { @class = "contact-form" }))
+                    {
+                        <input type="text" name="name" placeholder="Tên" />
+                        <input type="email" name="email" placeholder="Email" />
+                        <input type="text" name="phone" placeholder="Điện thoại" />
+                        <textarea name="message" placeholder="Nội dung cần liên hệ"></textarea>
+
+                        <button type="submit">Send</button>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

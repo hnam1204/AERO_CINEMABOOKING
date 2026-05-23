@@ -1,0 +1,282 @@
+﻿<style>
+    .static-page {
+        background: #f4f4f4;
+        color: #111;
+        padding: 20px 0 24px;
+        min-height: 420px;
+        letter-spacing: 1.2px;
+    }
+
+    .static-wrap {
+        width: 88%;
+        max-width: 1040px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        gap: 36px;
+        align-items: start;
+    }
+
+    .side-menu {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+        .side-menu li {
+            position: relative;
+            height: 34px;
+            margin-bottom: 5px;
+            background: #cfcfcf;
+            display: flex;
+            align-items: center;
+            padding-left: 0;
+            color: #111;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1.2px;
+            cursor: pointer;
+            transition: .2s;
+        }
+
+            .side-menu li a {
+                display: flex;
+                align-items: center;
+                width: 100%;
+                height: 100%;
+                padding-left: 28px;
+                color: inherit;
+                text-decoration: none;
+            }
+
+            .side-menu li:before {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                border-top: 17px solid transparent;
+                border-bottom: 17px solid transparent;
+                border-left: 18px solid #f4f4f4;
+                z-index: 2;
+            }
+
+            .side-menu li:after {
+                content: "";
+                position: absolute;
+                right: -14px;
+                top: 0;
+                border-top: 17px solid transparent;
+                border-bottom: 17px solid transparent;
+                border-left: 14px solid #cfcfcf;
+                transition: .2s;
+                z-index: 1;
+            }
+
+            .side-menu li.active,
+            .side-menu li:hover {
+                background: #e82719;
+                color: #fff;
+            }
+
+                .side-menu li.active:after,
+                .side-menu li:hover:after {
+                    border-left-color: #e82719;
+                }
+
+    .static-content {
+        padding: 18px 0 8px;
+    }
+
+    .static-title {
+        margin: 0 0 24px;
+        color: #111;
+        font-size: 18px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: capitalize;
+    }
+
+    .static-text {
+        color: #111;
+        font-size: 14px;
+        font-weight: 500;
+        line-height: 1.9;
+        letter-spacing: 1.2px;
+        max-width: 760px;
+    }
+
+        .static-text p {
+            margin: 0 0 10px;
+        }
+
+        .static-text strong {
+            font-weight: 900;
+        }
+
+        .static-text ul {
+            padding-left: 22px;
+            margin-top: 8px;
+        }
+
+        .static-text li {
+            margin-bottom: 8px;
+        }
+
+    .contact-main {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .map-box {
+        width: 100%;
+        height: 270px;
+        background: #ddd;
+        border: 1px solid #d0d0d0;
+        overflow: hidden;
+    }
+
+        .map-box iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+
+    .contact-content-grid {
+        display: grid;
+        grid-template-columns: 1fr 330px;
+        gap: 32px;
+        align-items: start;
+    }
+
+    .contact-info h3,
+    .contact-form-box h3 {
+        margin: 0 0 12px;
+        color: #111;
+        font-size: 20px;
+        font-weight: 500;
+        letter-spacing: 1.5px;
+    }
+
+    .contact-info {
+        color: #111;
+        font-size: 13px;
+        line-height: 1.8;
+        font-weight: 500;
+        letter-spacing: 1.1px;
+    }
+
+        .contact-info strong {
+            font-weight: 900;
+        }
+
+    .contact-info-group {
+        margin-bottom: 10px;
+    }
+
+    .contact-form-box {
+        border: 1px solid #d0d0d0;
+        background: #f8f8f8;
+        padding: 18px 20px 22px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+        width: 100%;
+        border: 1px solid #d1d1d1;
+        background: #fff;
+        color: #333;
+        outline: none;
+        padding: 0 12px;
+        font-size: 12px;
+        letter-spacing: .8px;
+        margin-bottom: 8px;
+    }
+
+    .contact-form input {
+        height: 38px;
+    }
+
+    .contact-form textarea {
+        height: 92px;
+        padding-top: 12px;
+        resize: vertical;
+    }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #e82719;
+            box-shadow: 0 0 0 2px rgba(232,39,25,.12);
+        }
+
+    .contact-form button {
+        width: 74px;
+        height: 36px;
+        border: 0;
+        background: #d83a3a;
+        color: #fff;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: .8px;
+        cursor: pointer;
+        transition: .2s;
+    }
+
+        .contact-form button:hover {
+            background: #bf160d;
+        }
+
+    .faq-item {
+        margin-bottom: 16px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .faq-question {
+        font-weight: 900;
+        margin-bottom: 6px;
+    }
+
+    @@media (max-width: 991px) {
+        .static-wrap {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .side-menu li:after {
+            display: none;
+        }
+
+        .static-content {
+            padding-top: 0;
+        }
+
+        .contact-content-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .contact-form-box {
+            max-width: 420px;
+        }
+    }
+
+    @@media (max-width: 575px) {
+        .static-wrap {
+            width: 92%;
+        }
+
+        .static-title {
+            font-size: 17px;
+            letter-spacing: 2px;
+        }
+
+        .static-text {
+            font-size: 13px;
+        }
+
+        .map-box {
+            height: 230px;
+        }
+    }
+</style>

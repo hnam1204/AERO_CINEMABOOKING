@@ -1,0 +1,217 @@
+﻿@model IEnumerable<AERO_CINEMA_BOOKING.Models.Seat>
+@using AERO_CINEMA_BOOKING.Models
+
+@{
+    ViewBag.Title = "Chọn ghế";
+    var showtime = ViewBag.Showtime as Showtime;
+    var bookedSeatIds = ViewBag.BookedSeatIds as List<int>;
+}
+
+<style>
+    .seat-page {
+        padding: 50px 0;
+        background: #111;
+        min-height: 700px;
+        color: #fff;
+    }
+
+    .booking-info {
+        background: #252429;
+        padding: 20px;
+        margin-bottom: 24px;
+    }
+
+        .booking-info h2 {
+            margin-top: 0;
+            color: #FFE53D;
+            font-weight: 800;
+        }
+
+    .screen {
+        background: #fff;
+        color: #111;
+        text-align: center;
+        padding: 12px;
+        margin: 30px auto;
+        max-width: 700px;
+        font-weight: 800;
+        border-radius: 0 0 50% 50%;
+    }
+
+    .seat-map {
+        max-width: 760px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(10, 1fr);
+        gap: 10px;
+    }
+
+    .seat-item input {
+        display: none;
+    }
+
+    .seat-label {
+        height: 42px;
+        background: #60666D;
+        color: #fff;
+        border-radius: 4px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        font-weight: 700;
+        font-size: 13px;
+    }
+
+    .seat-item input:checked + .seat-label {
+        background: #007BFF;
+    }
+
+    .seat-label.booked {
+        background: #DF2D1A;
+        cursor: not-allowed;
+        opacity: .8;
+    }
+
+    .legend {
+        display: flex;
+        justify-content: center;
+        gap: 18px;
+        margin: 28px 0;
+        flex-wrap: wrap;
+    }
+
+        .legend span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+        }
+
+    .box {
+        width: 20px;
+        height: 20px;
+        border-radius: 3px;
+        display: inline-block;
+    }
+
+    .available {
+        background: #60666D;
+    }
+
+    .selected {
+        background: #007BFF;
+    }
+
+    .booked {
+        background: #DF2D1A;
+    }
+
+    .booking-bottom {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    .total {
+        font-size: 24px;
+        font-weight: 800;
+        color: #FFE53D;
+        margin-bottom: 18px;
+    }
+
+    .btn-confirm {
+        background: #8E0404;
+        color: #fff;
+        border: 0;
+        padding: 13px 28px;
+        border-radius: 5px;
+        font-weight: 800;
+    }
+
+        .btn-confirm:hover {
+            background: #6B0303;
+        }
+
+    .alert-error {
+        background: #DF2D1A;
+        padding: 12px;
+        margin-bottom: 18px;
+        color: #fff;
+    }
+</style>
+
+<div class="seat-page">
+    <div class="aero-container">
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert-error">@TempData["Error"]</div>
+        }
+
+        <div class="booking-info">
+            <h2>@showtime.Movie.Title</h2>
+            <div>
+                Phòng: @showtime.Room.RoomName |
+                Ngày: @showtime.ShowDate.ToString("dd/MM/yyyy") |
+                Giờ: @showtime.StartTime.ToString(@"hh\:mm") |
+                Giá vé: @showtime.Price.ToString("N0") đ
+            </div>
+        </div>
+
+        <div class="screen">MÀN HÌNH</div>
+
+        @using (Html.BeginForm("Confirm", "Bookings", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="showtimeId" value="@showtime.ShowtimeId" />
+
+            <div class="seat-map">
+                @foreach (var seat in Model)
+                {
+                    bool isBooked = bookedSeatIds != null && bookedSeatIds.Contains(seat.SeatId);
+
+                    <label class="seat-item">
+                        @if (isBooked)
+                        {
+                            <input type="checkbox" disabled />
+                            <span class="seat-label booked">@seat.SeatCode</span>
+                        }
+                        else
+                        {
+                            <input type="checkbox" name="seatIds" value="@seat.SeatId" data-price="@showtime.Price" />
+                            <span class="seat-label">@seat.SeatCode</span>
+                        }
+                    </label>
+                }
+            </div>
+
+            <div class="legend">
+                <span><i class="box available"></i> Ghế trống</span>
+                <span><i class="box selected"></i> Ghế đang chọn</span>
+                <span><i class="box booked"></i> Ghế đã đặt</span>
+            </div>
+
+            <div class="booking-bottom">
+                <div class="total">Tổng tiền: <span id="totalAmount">0</span> đ</div>
+                <button type="submit" class="btn-confirm">Xác nhận đặt vé</button>
+            </div>
+        }
+    </div>
+</div>
+
+@section scripts {
+    <script>
+        function formatMoney(number) {
+            return number.toLocaleString('vi-VN');
+        }
+
+        $('input[name="seatIds"]').change(function () {
+            var total = 0;
+
+            $('input[name="seatIds"]:checked').each(function () {
+                total += parseFloat($(this).data('price'));
+            });
+
+            $('#totalAmount').text(formatMoney(total));
+        });
+    </script>
+}

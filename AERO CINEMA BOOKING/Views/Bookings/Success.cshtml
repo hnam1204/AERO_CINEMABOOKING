@@ -1,0 +1,120 @@
+﻿@model AERO_CINEMA_BOOKING.Models.Booking
+
+@{
+    ViewBag.Title = "Đặt vé thành công";
+}
+
+<style>
+    .success-page {
+        padding: 60px 0;
+        background: #f5f5f5;
+    }
+
+    .ticket-box {
+        max-width: 720px;
+        margin: 0 auto;
+        background: #fff;
+        padding: 30px;
+        border-top: 6px solid #8E0404;
+        box-shadow: rgba(0,0,0,0.15) 0 4px 12px;
+    }
+
+    .success-title {
+        text-align: center;
+        font-size: 30px;
+        font-weight: 800;
+        color: #8E0404;
+        margin-bottom: 20px;
+    }
+
+    .ticket-code {
+        text-align: center;
+        background: #111;
+        color: #FFE53D;
+        padding: 14px;
+        font-size: 24px;
+        font-weight: 800;
+        margin-bottom: 24px;
+    }
+
+    .ticket-row {
+        display: grid;
+        grid-template-columns: 180px 1fr;
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+        .ticket-row strong {
+            color: #212529;
+        }
+
+    .actions {
+        text-align: center;
+        margin-top: 28px;
+    }
+
+    .btn-main {
+        background: #8E0404;
+        color: #fff;
+        padding: 12px 22px;
+        border-radius: 5px;
+        font-weight: 700;
+    }
+
+        .btn-main:hover {
+            background: #6B0303;
+            color: #fff;
+            text-decoration: none;
+        }
+</style>
+
+<div class="success-page">
+    <div class="aero-container">
+        <div class="ticket-box">
+            <h1 class="success-title">Đặt vé thành công</h1>
+
+            <div class="ticket-code">@Model.BookingCode</div>
+
+            <div class="ticket-row">
+                <strong>Phim</strong>
+                <span>@Model.Showtime.Movie.Title</span>
+            </div>
+
+            <div class="ticket-row">
+                <strong>Phòng</strong>
+                <span>@Model.Showtime.Room.RoomName</span>
+            </div>
+
+            <div class="ticket-row">
+                <strong>Ngày chiếu</strong>
+                <span>@Model.Showtime.ShowDate.ToString("dd/MM/yyyy")</span>
+            </div>
+
+            <div class="ticket-row">
+                <strong>Giờ chiếu</strong>
+                <span>@Model.Showtime.StartTime.ToString(@"hh\:mm")</span>
+            </div>
+
+            <div class="ticket-row">
+                <strong>Ghế</strong>
+                <span>
+                    @string.Join(", ", Model.BookingDetails.Select(d => d.Seat.SeatCode))
+                </span>
+            </div>
+
+            <div class="ticket-row">
+                <strong>Tổng tiền</strong>
+                <span>@Model.TotalAmount.ToString("N0") đ</span>
+            </div>
+
+            <div class="ticket-row">
+                <strong>Thanh toán</strong>
+                <span>@Model.PaymentStatus</span>
+            </div>
+
+            <div class="actions">
+                <a class="btn-main" href="@Url.Action("MyTickets", "Bookings")">Xem vé của tôi</a>
+            </div>
+        </div>
+    </div>
+</div>

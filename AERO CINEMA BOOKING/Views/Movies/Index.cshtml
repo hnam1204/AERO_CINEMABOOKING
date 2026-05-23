@@ -1,0 +1,209 @@
+﻿@model IEnumerable<AERO_CINEMA_BOOKING.Models.Movie>
+@using AERO_CINEMA_BOOKING.Models
+
+@{
+    ViewBag.Title = ViewBag.Title ?? "Danh sách phim";
+    var genres = ViewBag.Genres as List<Genre>;
+}
+
+<style>
+    .movie-page {
+        padding: 50px 0;
+    }
+
+    .page-title {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 24px;
+        color: #212529;
+    }
+
+    .filter-box {
+        background: #252429;
+        padding: 20px;
+        margin-bottom: 30px;
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 140px;
+        gap: 12px;
+    }
+
+        .filter-box input,
+        .filter-box select {
+            height: 42px;
+            border: 1px solid #ccc;
+            padding: 8px 12px;
+        }
+
+        .filter-box button {
+            height: 42px;
+            border: 0;
+            background: #8E0404;
+            color: #fff;
+            font-weight: 700;
+            border-radius: 4px;
+        }
+
+    .movie-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+    }
+
+    .movie-card {
+        background: #fff;
+        border: 1px solid #eee;
+        border-radius: 4px;
+        overflow: hidden;
+        box-shadow: rgba(0,0,0,0.1) 0 2px 8px;
+        transition: .2s;
+    }
+
+        .movie-card:hover {
+            transform: translateY(-4px);
+            box-shadow: rgba(0,0,0,0.2) 0 4px 12px;
+        }
+
+    .movie-poster {
+        height: 340px;
+        background: #111;
+    }
+
+        .movie-poster img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+    .movie-body {
+        padding: 16px;
+    }
+
+    .movie-title {
+        font-size: 17px;
+        font-weight: 700;
+        min-height: 44px;
+        color: #212529;
+    }
+
+    .movie-meta {
+        color: #60666D;
+        font-size: 13px;
+        line-height: 1.7;
+        margin: 10px 0 14px;
+    }
+
+    .movie-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .btn-detail,
+    .btn-book {
+        height: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 4px;
+        font-size: 13px;
+        font-weight: 700;
+    }
+
+    .btn-detail {
+        border: 1px solid #ccc;
+        color: #333;
+    }
+
+    .btn-book {
+        background: #8E0404;
+        color: #fff;
+    }
+
+        .btn-book:hover {
+            background: #6B0303;
+            color: #fff;
+            text-decoration: none;
+        }
+
+    @@media(max-width: 991px) {
+        .movie-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .filter-box {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @@media(max-width: 575px) {
+        .movie-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<div class="movie-page">
+    <div class="aero-container">
+        <h1 class="page-title">@ViewBag.Title</h1>
+
+        @using (Html.BeginForm("Index", "Movies", FormMethod.Get))
+        {
+            <div class="filter-box">
+                <input type="text" name="keyword" value="@ViewBag.Keyword" placeholder="Tìm kiếm phim..." />
+
+                <select name="genreId">
+                    <option value="">Tất cả thể loại</option>
+                    @if (genres != null)
+                    {
+                        foreach (var genre in genres)
+                        {
+                            <option value="@genre.GenreId" @(ViewBag.GenreId == genre.GenreId ? "selected" : "")>
+                                @genre.GenreName
+                            </option>
+                        }
+                    }
+                </select>
+
+                <select name="status">
+                    <option value="">Tất cả trạng thái</option>
+                    <option value="NowShowing">Đang chiếu</option>
+                    <option value="ComingSoon">Sắp chiếu</option>
+                </select>
+
+                <button type="submit">Tìm kiếm</button>
+            </div>
+        }
+
+        <div class="movie-grid">
+            @foreach (var movie in Model)
+            {
+                <div class="movie-card">
+                    <div class="movie-poster">
+                        @if (!string.IsNullOrEmpty(movie.PosterUrl))
+                        {
+                            <img src="@movie.PosterUrl" alt="@movie.Title" />
+                        }
+                        else
+                        {
+                            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=80" alt="@movie.Title" />
+                        }
+                    </div>
+
+                    <div class="movie-body">
+                        <div class="movie-title">@movie.Title</div>
+
+                        <div class="movie-meta">
+                            Thời lượng: @movie.Duration phút<br />
+                            Ngày chiếu: @movie.ReleaseDate.ToString("dd/MM/yyyy")
+                        </div>
+
+                        <div class="movie-actions">
+                            <a class="btn-detail" href="@Url.Action("Details", "Movies", new { id = movie.MovieId })">Chi tiết</a>
+                            <a class="btn-book" href="@Url.Action("Details", "Movies", new { id = movie.MovieId })">Đặt vé</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

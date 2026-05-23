@@ -1,0 +1,54 @@
+﻿@{
+    ViewBag.Title = "Các câu hỏi thường gặp";
+    ViewBag.ActivePage = "CauHoiThuongGap";
+}
+
+@Html.Partial("_StaticPageCss")
+
+<section class="static-page">
+    <div class="static-wrap">
+        @Html.Partial("_StaticSideMenu")
+
+        <div class="static-content">
+            <h1 class="static-title">Các Câu Hỏi Thường Gặp</h1>
+
+            <div class="static-text">
+                <div class="faq-item">
+                    <div class="faq-question">1. Tôi có cần đăng nhập để đặt vé không?</div>
+                    <p>
+                        Có. Khách hàng cần đăng nhập để hệ thống lưu thông tin đặt vé và lịch sử vé cá nhân.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">2. Tôi có thể hủy vé sau khi đặt không?</div>
+                    <p>
+                        Có thể hủy vé nếu suất chiếu chưa bắt đầu. Vé đã quá giờ chiếu sẽ không được hủy.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">3. Làm sao để biết ghế đã được đặt?</div>
+                    <p>
+                        Trong màn hình chọn ghế, ghế đã được đặt sẽ có màu khác và không thể chọn lại.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">4. Tôi thanh toán bằng cách nào?</div>
+                    <p>
+                        Phiên bản cơ bản hỗ trợ đặt vé online và thanh toán tại quầy.
+                        Quản trị viên có thể xác nhận trạng thái thanh toán.
+                    </p>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">5. Tôi có thể xem lại vé đã đặt ở đâu?</div>
+                    <p>
+                        Sau khi đăng nhập, khách hàng vào mục Thành viên hoặc Vé của tôi để xem lịch sử đặt vé.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

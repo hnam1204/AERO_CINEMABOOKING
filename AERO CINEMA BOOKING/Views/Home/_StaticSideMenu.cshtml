@@ -1,0 +1,27 @@
+﻿<aside>
+    <ul class="side-menu">
+        <li class="@(ViewBag.ActivePage == "GioiThieu" ? "active" : "")">
+            <a href="@Url.Action("GioiThieu", "Home")">Giới thiệu</a>
+        </li>
+
+        <li class="@(ViewBag.ActivePage == "LienHe" ? "active" : "")">
+            <a href="@Url.Action("LienHe", "Home")">Liên hệ</a>
+        </li>
+
+        <li class="@(ViewBag.ActivePage == "DieuKhoanChung" ? "active" : "")">
+            <a href="@Url.Action("DieuKhoanChung", "Home")">Điều khoản chung</a>
+        </li>
+
+        <li class="@(ViewBag.ActivePage == "ChinhSachThanhToan" ? "active" : "")">
+            <a href="@Url.Action("ChinhSachThanhToan", "Home")">Chính sách thanh toán</a>
+        </li>
+
+        <li class="@(ViewBag.ActivePage == "ChinhSachBaoMat" ? "active" : "")">
+            <a href="@Url.Action("ChinhSachBaoMat", "Home")">Chính sách bảo mật</a>
+        </li>
+
+        <li class="@(ViewBag.ActivePage == "CauHoiThuongGap" ? "active" : "")">
+            <a href="@Url.Action("CauHoiThuongGap", "Home")">Các câu hỏi thường gặp</a>
+        </li>
+    </ul>
+</aside>

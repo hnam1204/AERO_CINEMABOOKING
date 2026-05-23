@@ -1,0 +1,197 @@
+﻿@{
+    ViewBag.Title = "Ưu đãi";
+}
+
+<style>
+    .promotion-page {
+        background: #f4f4f4;
+        padding: 20px 0 46px;
+        min-height: 360px;
+        font-weight: 400;
+    }
+
+    .promotion-wrap {
+        width: 88%;
+        max-width: 660px;
+        margin: 0 auto;
+    }
+
+    .promotion-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        align-items: start;
+    }
+
+    .promotion-card {
+        position: relative;
+        display: block;
+        height: 240px;
+        background: #111;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, .16);
+        transition: .25s;
+        cursor: pointer;
+    }
+
+        .promotion-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: .35s;
+        }
+
+        .promotion-card::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0);
+            z-index: 1;
+            transition: .25s;
+            pointer-events: none;
+        }
+
+    .promotion-content {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 2;
+        padding: 10px 8px;
+        color: #fff;
+        text-shadow: 0 2px 5px rgba(0, 0, 0, .85);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: .25s;
+        pointer-events: none;
+    }
+
+    .promotion-name {
+        margin: 0 0 10px;
+        color: #fff;
+        font-size: 12px;
+        line-height: 1.25;
+        font-weight: 500;
+        letter-spacing: 1.2px;
+        text-transform: uppercase;
+    }
+
+    .promotion-desc {
+        color: #fff;
+        font-size: 10px;
+        line-height: 1.5;
+        font-weight: 400;
+        letter-spacing: .5px;
+    }
+
+    .promotion-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 22px rgba(0, 0, 0, .24);
+    }
+
+        .promotion-card:hover::after {
+            background: linear-gradient( to bottom, rgba(0, 0, 0, .78), rgba(0, 0, 0, .44), rgba(0, 0, 0, .66) );
+        }
+
+        .promotion-card:hover .promotion-content {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .promotion-card:hover img {
+            transform: scale(1.05);
+            filter: brightness(.88);
+        }
+
+    .promotion-title {
+        display: none;
+    }
+
+    @@media (max-width: 991px) {
+        .promotion-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+
+        .promotion-card {
+            height: 280px;
+        }
+
+        .promotion-name {
+            font-size: 14px;
+        }
+
+        .promotion-desc {
+            font-size: 11px;
+        }
+    }
+
+    @@media (max-width: 575px) {
+        .promotion-wrap {
+            width: 92%;
+        }
+
+        .promotion-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .promotion-card {
+            height: 420px;
+        }
+    }
+</style>
+
+<section class="promotion-page">
+    <div class="promotion-wrap">
+        <h1 class="promotion-title">Ưu đãi</h1>
+
+        <div class="promotion-grid">
+            <a href="@Url.RouteUrl("UuDaiChiTiet", new { slug = "uu-dai-khi-thanh-toan-bang-shopeepay-49" })" class="promotion-card">
+                <img src="@Url.Content("~/Content/images/promo/promo1.png")" alt="Ưu đãi ShopeePay" />
+
+                <div class="promotion-content">
+                    <h2 class="promotion-name">Ưu đãi khi thanh toán bằng...</h2>
+                    <div class="promotion-desc">
+                        Giảm giá lên đến 20% khi thanh toán bằng ví ShopeePay tại Website và Ứng dụng AERO CINE.
+                    </div>
+                </div>
+            </a>
+
+            <a href="@Url.RouteUrl("UuDaiChiTiet", new { slug = "tieu-chi-phan-loai-phim-theo-lua-tuoi-42" })" class="promotion-card">
+                <img src="@Url.Content("~/Content/images/promo/promo2.png")" alt="Tiêu chí phân loại phim theo lứa tuổi" />
+
+                <div class="promotion-content">
+                    <h2 class="promotion-name">Tiêu chí phân loại phim</h2>
+                    <div class="promotion-desc">
+                        Cập nhật quy định phân loại phim theo độ tuổi khi xem phim tại rạp.
+                    </div>
+                </div>
+            </a>
+
+            <a href="@Url.RouteUrl("UuDaiChiTiet", new { slug = "thu-ba-vui-ve-5" })" class="promotion-card">
+                <img src="@Url.Content("~/Content/images/promo/promo3.png")" alt="Thứ ba vui vẻ" />
+
+                <div class="promotion-content">
+                    <h2 class="promotion-name">Happy Tuesday</h2>
+                    <div class="promotion-desc">
+                        Đồng giá vé vào thứ 3 hằng tuần, áp dụng theo điều kiện chương trình.
+                    </div>
+                </div>
+            </a>
+
+            <a href="@Url.RouteUrl("UuDaiChiTiet", new { slug = "dcine-s-day-ngay-hoi-xem-phim-dcine-4" })" class="promotion-card">
+                <img src="@Url.Content("~/Content/images/promo/promo4.png")" alt="Ngày hội xem phim" />
+
+                <div class="promotion-content">
+                    <h2 class="promotion-name">Ngày hội xem phim</h2>
+                    <div class="promotion-desc">
+                        Vé xem phim ưu đãi chỉ từ 45.000Đ vào ngày áp dụng chương trình.
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>

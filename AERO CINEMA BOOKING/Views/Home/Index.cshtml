@@ -1,0 +1,946 @@
+﻿@model IEnumerable<AERO_CINEMA_BOOKING.Models.Movie>
+@using AERO_CINEMA_BOOKING.Models
+
+@{
+    ViewBag.Title = "Trang chủ";
+
+    var movies = Model != null && Model.Any()
+        ? Model.ToList()
+        : new List<Movie>();
+}
+
+<style>
+    /* ================= HERO SLIDER ================= */
+
+    .hero-slider {
+        height: 350px;
+        position: relative;
+        overflow: hidden;
+        background: #000;
+        border-top: 4px solid #cf000b;
+    }
+
+    .hero-slide {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        visibility: hidden;
+        transform: scale(1.06);
+        transition: opacity .85s ease, visibility .85s ease, transform 4.5s ease;
+        background-size: cover;
+        background-position: center;
+    }
+
+        .hero-slide.active {
+            opacity: 1;
+            visibility: visible;
+            transform: scale(1);
+            z-index: 2;
+        }
+
+        .hero-slide::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            background: linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.36), rgba(0,0,0,.58)), linear-gradient(to top, rgba(0,0,0,.72), rgba(0,0,0,.08));
+        }
+
+    .hero-content {
+        position: relative;
+        z-index: 3;
+        width: 88%;
+        max-width: 660px;
+        height: 100%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+    }
+
+    .hero-text {
+        max-width: 430px;
+        color: #fff;
+        text-shadow: 0 3px 16px rgba(0,0,0,.8);
+        transform: translateY(16px);
+        opacity: 0;
+        transition: opacity .75s ease, transform .75s ease;
+    }
+
+    .hero-slide.active .hero-text {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    .hero-kicker {
+        color: #ffe53d;
+        font-size: 11px;
+        font-weight: 900;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        margin-bottom: 13px;
+    }
+
+    .hero-title {
+        margin: 0 0 17px;
+        color: #fff;
+        font-size: 36px;
+        line-height: 1.05;
+        font-weight: 900;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+    }
+
+        .hero-title span {
+            display: block;
+            color: #ffe53d;
+        }
+
+    .hero-desc {
+        max-width: 420px;
+        color: #fff;
+        font-size: 13px;
+        line-height: 1.75;
+        letter-spacing: .8px;
+        margin-bottom: 22px;
+    }
+
+    .hero-btn {
+        min-width: 108px;
+        height: 36px;
+        padding: 0 17px;
+        background: #e82719;
+        color: #fff;
+        border-radius: 5px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 11px;
+        font-weight: 900;
+        letter-spacing: 1px;
+        transition: .2s;
+    }
+
+        .hero-btn:hover {
+            background: #bf160d;
+            color: #fff;
+            transform: translateY(-1px);
+            box-shadow: 0 8px 18px rgba(232,39,25,.25);
+        }
+
+    .hero-arrow {
+        position: absolute;
+        top: 50%;
+        z-index: 6;
+        width: 32px;
+        height: 48px;
+        border: 0;
+        background: rgba(0,0,0,.35);
+        color: #fff;
+        font-size: 30px;
+        line-height: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transform: translateY(-50%);
+        cursor: pointer;
+        transition: .2s;
+    }
+
+        .hero-arrow:hover {
+            background: rgba(232,39,25,.85);
+        }
+
+        .hero-arrow.prev {
+            left: 10px;
+        }
+
+        .hero-arrow.next {
+            right: 10px;
+        }
+
+    .hero-dots {
+        position: absolute;
+        left: 50%;
+        bottom: 16px;
+        transform: translateX(-50%);
+        z-index: 7;
+        display: flex;
+        align-items: center;
+        gap: 7px;
+    }
+
+    .hero-dot {
+        width: 8px;
+        height: 8px;
+        border: 0;
+        border-radius: 50%;
+        background: #fff;
+        cursor: pointer;
+        padding: 0;
+        transition: .2s;
+        opacity: .9;
+    }
+
+        .hero-dot.active {
+            width: 11px;
+            height: 11px;
+            background: #ffe53d;
+            opacity: 1;
+            box-shadow: 0 0 10px rgba(255,229,61,.8);
+        }
+
+    /* ================= QUICK BUY ================= */
+
+    .quick-buy {
+        background: linear-gradient(#666, #383838);
+        padding: 15px 0;
+        border-top: 1px solid rgba(255,255,255,.12);
+        border-bottom: 4px solid #1b1b1b;
+    }
+
+    .quick-buy-grid {
+        width: 88%;
+        max-width: 660px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 185px 1fr;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .quick-title {
+        font-size: 23px;
+        line-height: 1.08;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #fff;
+        display: flex;
+        align-items: center;
+        gap: 11px;
+    }
+
+    .quick-arrow {
+        font-size: 40px;
+        color: rgba(255,255,255,.45);
+    }
+
+    .quick-form {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 11px 13px;
+    }
+
+        .quick-form select,
+        .quick-form input {
+            width: 100%;
+            height: 34px;
+            border: 0;
+            border-radius: 3px;
+            background: #fff;
+            color: #222;
+            padding: 0 11px;
+            font-size: 10.5px;
+            letter-spacing: 1px;
+            outline: none;
+        }
+
+            .quick-form select:focus,
+            .quick-form input:focus {
+                box-shadow: 0 0 0 2px rgba(255,229,61,.45);
+            }
+
+    /* ================= MOVIE SECTION ================= */
+
+    .movies-section {
+        background: #242527;
+        padding: 34px 0 44px;
+    }
+
+    .movie-row-wrap {
+        position: relative;
+    }
+
+    .movie-row {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 13px;
+        align-items: stretch;
+    }
+
+    .movie-card-dcine {
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        min-height: 318px;
+    }
+
+    .movie-poster-dcine {
+        height: 210px;
+        position: relative;
+        background: #111;
+        border-radius: 4px;
+        overflow: hidden;
+        flex-shrink: 0;
+        box-shadow: 0 8px 16px rgba(0,0,0,.22);
+    }
+
+        .movie-poster-dcine img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .35s;
+        }
+
+    .movie-card-dcine:hover img {
+        transform: scale(1.05);
+        filter: brightness(1.06);
+    }
+
+    .movie-age {
+        position: absolute;
+        right: 6px;
+        top: 6px;
+        min-width: 30px;
+        height: 27px;
+        background: #ffe53d;
+        color: #000;
+        border-radius: 6px;
+        font-size: 10.5px;
+        font-weight: 900;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,.35);
+    }
+
+    .movie-title-dcine {
+        height: 52px;
+        margin: 11px 0 8px;
+        color: #fff;
+        font-size: 10px;
+        line-height: 1.35;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        overflow: hidden;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+    }
+
+        .movie-title-dcine a {
+            color: #fff;
+        }
+
+            .movie-title-dcine a:hover {
+                color: #ffe53d;
+            }
+
+    .btn-book-dcine {
+        width: 100%;
+        height: 31px;
+        margin-top: auto;
+        background: #e82719;
+        color: #fff;
+        border-radius: 5px;
+        font-size: 10.5px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: .2s;
+    }
+
+        .btn-book-dcine:hover {
+            background: #bf160d;
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+    .slider-arrow {
+        position: absolute;
+        top: 100px;
+        transform: translateY(-50%);
+        font-size: 40px;
+        font-weight: 200;
+        color: rgba(255,255,255,.75);
+        z-index: 2;
+    }
+
+        .slider-arrow.left {
+            left: -22px;
+        }
+
+        .slider-arrow.right {
+            right: -22px;
+        }
+
+    /* ================= PROMO ================= */
+
+    .promo-section {
+        background: #36393d;
+        padding: 35px 0 42px;
+    }
+
+    .promo-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+    }
+
+    .promo-card {
+        overflow: hidden;
+        border-radius: 4px;
+        background: #111;
+    }
+
+        .promo-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background: #111;
+            transition: .25s;
+        }
+
+        .promo-card:hover img {
+            transform: scale(1.04);
+            filter: brightness(1.08);
+        }
+
+    /* ================= SERVICE ================= */
+
+    .service-section {
+        background: #242527;
+        padding: 35px 0 48px;
+    }
+
+    .service-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 17px;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        background: #111;
+        border-radius: 4px;
+    }
+
+    .service-card h3 {
+        margin: 14px 0 11px;
+        color: #fff;
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 2.3px;
+        text-transform: uppercase;
+    }
+
+    .service-card p {
+        color: #eee;
+        font-size: 9.5px;
+        line-height: 1.9;
+        letter-spacing: 1.4px;
+        text-transform: uppercase;
+    }
+
+    .service-more {
+        display: block;
+        text-align: right;
+        color: #ffb000;
+        font-style: italic;
+        font-size: 10.5px;
+        font-weight: 700;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @@media (max-width: 991px) {
+        .hero-slider {
+            height: 390px;
+        }
+
+        .hero-title {
+            font-size: 34px;
+        }
+
+        .quick-buy-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .quick-form {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .movie-row {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .movie-poster-dcine {
+            height: 300px;
+        }
+
+        .promo-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .service-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .slider-arrow {
+            display: none;
+        }
+    }
+
+    @@media (max-width: 575px) {
+        .hero-content,
+        .quick-buy-grid {
+            width: 92%;
+        }
+
+        .hero-slider {
+            height: 390px;
+        }
+
+        .hero-title {
+            font-size: 28px;
+        }
+
+        .hero-desc {
+            font-size: 13px;
+        }
+
+        .hero-arrow {
+            display: none;
+        }
+
+        .quick-title {
+            font-size: 25px;
+        }
+
+        .quick-form {
+            grid-template-columns: 1fr;
+        }
+
+        .movie-row {
+            grid-template-columns: 1fr;
+        }
+
+        .movie-card-dcine {
+            min-height: auto;
+        }
+
+        .movie-poster-dcine {
+            height: 430px;
+        }
+
+        .promo-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .promo-card img,
+        .service-card img {
+            height: auto;
+        }
+    }
+</style>
+
+<section class="hero-slider" id="heroSlider">
+    <div class="hero-slide active" style="background-image:url('@Url.Content("~/Content/images/banner/banner1.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">AERO CINE PRESENTS</div>
+                <h1 class="hero-title">Một thời ta đã <span>yêu</span></h1>
+                <div class="hero-desc">
+                    Trải nghiệm đặt vé xem phim trực tuyến với giao diện hiện đại,
+                    lịch chiếu rõ ràng và chọn ghế nhanh chóng.
+                </div>
+                <a href="@Url.Action("Index", "Movies")" class="hero-btn">Đặt vé ngay</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner2.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">ĐẶT VÉ ONLINE</div>
+                <h1 class="hero-title">Chọn phim <span>chọn ghế</span></h1>
+                <div class="hero-desc">
+                    Đặt vé nhanh chóng, chọn rạp, chọn suất chiếu và chọn ghế dễ dàng.
+                </div>
+                <a href="@Url.RouteUrl("LichChieu")" class="hero-btn">Xem lịch chiếu</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner3.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">PHIM ĐANG CHIẾU</div>
+                <h1 class="hero-title">Bom tấn <span>mỗi ngày</span></h1>
+                <div class="hero-desc">
+                    Cập nhật phim mới, lịch chiếu mới và những suất chiếu hấp dẫn.
+                </div>
+                <a href="@Url.Action("Index", "Movies")" class="hero-btn">Khám phá phim</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner4.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">ƯU ĐÃI HẤP DẪN</div>
+                <h1 class="hero-title">Xem phim <span>tiết kiệm</span></h1>
+                <div class="hero-desc">
+                    Nhiều chương trình khuyến mãi, combo bắp nước và ưu đãi thành viên.
+                </div>
+                <a href="#" class="hero-btn">Xem ưu đãi</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner5.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">RẠP CHIẾU HIỆN ĐẠI</div>
+                <h1 class="hero-title">Âm thanh <span>sống động</span></h1>
+                <div class="hero-desc">
+                    Trải nghiệm không gian rạp chuyên nghiệp, hình ảnh sắc nét và âm thanh chất lượng.
+                </div>
+                <a href="@Url.RouteUrl("LichChieu")" class="hero-btn">Chọn rạp</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner6.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">THÀNH VIÊN AERO</div>
+                <h1 class="hero-title">Tích điểm <span>nhận quà</span></h1>
+                <div class="hero-desc">
+                    Đăng ký thành viên để lưu lịch sử vé, nhận ưu đãi và chăm sóc tốt hơn.
+                </div>
+                <a href="@Url.Action("Register", "Account")" class="hero-btn">Đăng ký ngay</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner7.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">COMBO RẠP PHIM</div>
+                <h1 class="hero-title">Bắp nước <span>siêu ngon</span></h1>
+                <div class="hero-desc">
+                    Thưởng thức phim hay cùng những combo bắp nước hấp dẫn tại AERO CINE.
+                </div>
+                <a href="#" class="hero-btn">Xem dịch vụ</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner8.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">LỊCH CHIẾU MỖI NGÀY</div>
+                <h1 class="hero-title">Nhiều suất <span>dễ chọn</span></h1>
+                <div class="hero-desc">
+                    Lọc lịch chiếu theo rạp, theo phim và theo ngày nhanh chóng.
+                </div>
+                <a href="@Url.RouteUrl("LichChieu")" class="hero-btn">Xem lịch chiếu</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-slide" style="background-image:url('@Url.Content("~/Content/images/banner/banner9.jpg")');">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-kicker">VÉ QUÀ TẶNG</div>
+                <h1 class="hero-title">Trao tặng <span>niềm vui</span></h1>
+                <div class="hero-desc">
+                    Vé xem phim là món quà ý nghĩa cho bạn bè, người thân và đồng nghiệp.
+                </div>
+                <a href="#" class="hero-btn">Xem thêm</a>
+            </div>
+        </div>
+    </div>
+
+    <button type="button" class="hero-arrow prev" id="heroPrev">‹</button>
+    <button type="button" class="hero-arrow next" id="heroNext">›</button>
+
+    <div class="hero-dots" id="heroDots">
+        <button type="button" class="hero-dot active" data-index="0"></button>
+        <button type="button" class="hero-dot" data-index="1"></button>
+        <button type="button" class="hero-dot" data-index="2"></button>
+        <button type="button" class="hero-dot" data-index="3"></button>
+        <button type="button" class="hero-dot" data-index="4"></button>
+        <button type="button" class="hero-dot" data-index="5"></button>
+        <button type="button" class="hero-dot" data-index="6"></button>
+        <button type="button" class="hero-dot" data-index="7"></button>
+        <button type="button" class="hero-dot" data-index="8"></button>
+    </div>
+</section>
+
+<section class="quick-buy">
+    <div class="quick-buy-grid">
+        <div class="quick-title">
+            <span>Mua vé<br />online</span>
+            <span class="quick-arrow">≫</span>
+        </div>
+
+        <form class="quick-form" action="@Url.RouteUrl("LichChieu")" method="get">
+            <select name="room">
+                <option>Rạp</option>
+                <option>AERO Cinema Quận 1</option>
+                <option>AERO Cinema Thủ Đức</option>
+                <option>AERO Cinema Gò Vấp</option>
+            </select>
+
+            <select name="movieId">
+                <option>Phim</option>
+                @foreach (var item in movies)
+                {
+                    <option value="@item.MovieId">@item.Title</option>
+                }
+            </select>
+
+            <input type="date" name="date" />
+
+            <select name="showtime">
+                <option>Suất chiếu</option>
+                <option>09:00</option>
+                <option>13:00</option>
+                <option>18:00</option>
+                <option>21:00</option>
+            </select>
+        </form>
+    </div>
+</section>
+
+<section class="movies-section">
+    <div class="site-inner">
+        <div class="section-title-line">
+            <h2>Đang chiếu<span>|Sắp chiếu</span></h2>
+        </div>
+
+        <div class="movie-row-wrap">
+            <div class="slider-arrow left">‹</div>
+            <div class="slider-arrow right">›</div>
+
+            <div class="movie-row">
+                @if (movies.Any())
+                {
+                    foreach (var movie in movies.Take(5))
+                    {
+                        <div class="movie-card-dcine">
+                            <div class="movie-poster-dcine">
+                                @if (!string.IsNullOrEmpty(movie.PosterUrl))
+                                {
+                                    <img src="@movie.PosterUrl" alt="@movie.Title" />
+                                }
+                                else
+                                {
+                                    <img src="@Url.Content("~/Content/images/poster/default-poster.jpg")" alt="@movie.Title" />
+                                }
+
+                                <div class="movie-age">T16</div>
+                            </div>
+
+                            <div class="movie-title-dcine">
+                                <a href="@Url.Action("Details", "Movies", new { id = movie.MovieId })">
+                                    @movie.Title
+                                </a>
+                            </div>
+
+                            <a class="btn-book-dcine" href="@Url.Action("Details", "Movies", new { id = movie.MovieId })">
+                                ▣ Đặt vé
+                            </a>
+                        </div>
+                    }
+                }
+                else
+                {
+                    <div class="movie-card-dcine">
+                        <div class="movie-poster-dcine">
+                            <img src="@Url.Content("~/Content/images/poster/poster1.jpg")" />
+                            <div class="movie-age">P</div>
+                        </div>
+                        <div class="movie-title-dcine">Doraemon: Nobita và chuyến phiêu lưu</div>
+                        <a class="btn-book-dcine" href="@Url.Action("Index", "Movies")">▣ Đặt vé</a>
+                    </div>
+
+                    <div class="movie-card-dcine">
+                        <div class="movie-poster-dcine">
+                            <img src="@Url.Content("~/Content/images/poster/poster2.jpg")" />
+                            <div class="movie-age">K</div>
+                        </div>
+                        <div class="movie-title-dcine">Tạm biệt Gohan</div>
+                        <a class="btn-book-dcine" href="@Url.Action("Index", "Movies")">▣ Đặt vé</a>
+                    </div>
+
+                    <div class="movie-card-dcine">
+                        <div class="movie-poster-dcine">
+                            <img src="@Url.Content("~/Content/images/poster/poster3.jpg")" />
+                            <div class="movie-age">T16</div>
+                        </div>
+                        <div class="movie-title-dcine">Một thời ta đã yêu</div>
+                        <a class="btn-book-dcine" href="@Url.Action("Index", "Movies")">▣ Đặt vé</a>
+                    </div>
+
+                    <div class="movie-card-dcine">
+                        <div class="movie-poster-dcine">
+                            <img src="@Url.Content("~/Content/images/poster/poster4.jpg")" />
+                            <div class="movie-age">T18</div>
+                        </div>
+                        <div class="movie-title-dcine">Mother Mary: Hào quang đơn độc</div>
+                        <a class="btn-book-dcine" href="@Url.Action("Index", "Movies")">▣ Đặt vé</a>
+                    </div>
+
+                    <div class="movie-card-dcine">
+                        <div class="movie-poster-dcine">
+                            <img src="@Url.Content("~/Content/images/poster/poster5.jpg")" />
+                            <div class="movie-age">T13</div>
+                        </div>
+                        <div class="movie-title-dcine">Biệt đội điện ảnh</div>
+                        <a class="btn-book-dcine" href="@Url.Action("Index", "Movies")">▣ Đặt vé</a>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="promo-section">
+    <div class="site-inner">
+        <div class="section-title-line">
+            <h2>Khuyến mãi và sự kiện</h2>
+        </div>
+
+        <div class="promo-grid">
+            <div class="promo-card">
+                <img src="@Url.Content("~/Content/images/promo/promo1.jpg")" />
+            </div>
+
+            <div class="promo-card">
+                <img src="@Url.Content("~/Content/images/promo/promo2.jpg")" />
+            </div>
+
+            <div class="promo-card">
+                <img src="@Url.Content("~/Content/images/promo/promo3.jpg")" />
+            </div>
+
+            <div class="promo-card">
+                <img src="@Url.Content("~/Content/images/promo/promo4.jpg")" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="service-section">
+    <div class="site-inner">
+        <div class="section-title-line">
+            <h2>Dịch vụ</h2>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <img src="@Url.Content("~/Content/images/service/service1.jpg")" />
+                <h3>Mua vé nhóm</h3>
+                <p>Mua vé nhóm tại AERO CINE – xem phim hay, nhận ngay ưu đãi.</p>
+                <a href="#" class="service-more">xem thêm</a>
+            </div>
+
+            <div class="service-card">
+                <img src="@Url.Content("~/Content/images/service/service2.jpg")" />
+                <h3>Thuê rạp / sự kiện</h3>
+                <p>Không gian điện ảnh cho những khoảnh khắc đáng nhớ.</p>
+                <a href="#" class="service-more">xem thêm</a>
+            </div>
+
+            <div class="service-card">
+                <img src="@Url.Content("~/Content/images/service/service3.jpg")" />
+                <h3>Vé quà tặng</h3>
+                <p>Món quà ý nghĩa cho mọi dịp gặp gỡ cùng người thân.</p>
+                <a href="#" class="service-more">xem thêm</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section scripts {
+    <script>
+        $(document).ready(function () {
+            var $slides = $('.hero-slide');
+            var $dots = $('.hero-dot');
+            var currentIndex = 0;
+            var autoTimer;
+            var delay = 3000;
+
+            function showSlide(index) {
+                if (index < 0) {
+                    index = $slides.length - 1;
+                }
+
+                if (index >= $slides.length) {
+                    index = 0;
+                }
+
+                currentIndex = index;
+
+                $slides.removeClass('active');
+                $slides.eq(currentIndex).addClass('active');
+
+                $dots.removeClass('active');
+                $dots.eq(currentIndex).addClass('active');
+            }
+
+            function nextSlide() {
+                showSlide(currentIndex + 1);
+            }
+
+            function prevSlide() {
+                showSlide(currentIndex - 1);
+            }
+
+            function startAuto() {
+                stopAuto();
+                autoTimer = setInterval(nextSlide, delay);
+            }
+
+            function stopAuto() {
+                if (autoTimer) {
+                    clearInterval(autoTimer);
+                }
+            }
+
+            $('#heroNext').on('click', function () {
+                nextSlide();
+                startAuto();
+            });
+
+            $('#heroPrev').on('click', function () {
+                prevSlide();
+                startAuto();
+            });
+
+            $dots.on('click', function () {
+                var index = parseInt($(this).data('index'));
+                showSlide(index);
+                startAuto();
+            });
+
+            $('#heroSlider').on('mouseenter', function () {
+                stopAuto();
+            });
+
+            $('#heroSlider').on('mouseleave', function () {
+                startAuto();
+            });
+
+            startAuto();
+        });
+    </script>
+}

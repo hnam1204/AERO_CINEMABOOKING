@@ -1,0 +1,410 @@
+﻿@{
+    ViewBag.Title = "Thành viên";
+}
+
+<style>
+    .member-page {
+        background: #f4f4f4;
+        color: #111;
+        padding: 18px 0 34px;
+        min-height: 430px;
+    }
+
+    .member-wrap {
+        width: 88%;
+        max-width: 660px;
+        margin: 0 auto;
+    }
+
+    .member-layout {
+        display: grid;
+        grid-template-columns: 170px 1fr;
+        gap: 16px;
+        align-items: start;
+    }
+
+    .member-sidebar {
+        padding-top: 0;
+    }
+
+    .member-menu {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+        .member-menu li {
+            position: relative;
+            height: 24px;
+            margin-bottom: 4px;
+            background: #d3d3d3;
+            color: #222;
+            font-size: 9.5px;
+            font-weight: 800;
+            letter-spacing: .4px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            padding-left: 24px;
+            cursor: pointer;
+            transition: .2s;
+            user-select: none;
+        }
+
+            .member-menu li::before {
+                content: "";
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 0;
+                height: 0;
+                border-top: 12px solid transparent;
+                border-bottom: 12px solid transparent;
+                border-left: 12px solid #f4f4f4;
+                z-index: 2;
+            }
+
+            .member-menu li::after {
+                content: "";
+                position: absolute;
+                left: 11px;
+                top: 0;
+                width: 0;
+                height: 0;
+                border-top: 12px solid transparent;
+                border-bottom: 12px solid transparent;
+                border-left: 12px solid #d3d3d3;
+                z-index: 3;
+                transition: .2s;
+            }
+
+            .member-menu li:hover,
+            .member-menu li.active {
+                background: #e82719;
+                color: #fff;
+            }
+
+                .member-menu li:hover::after,
+                .member-menu li.active::after {
+                    border-left-color: #e82719;
+                }
+
+    .member-content {
+        min-height: 300px;
+        background: #f4f4f4;
+    }
+
+    .member-panel {
+        display: none;
+        color: #111;
+        font-size: 10.5px;
+        line-height: 1.7;
+        letter-spacing: .6px;
+        font-weight: 500;
+    }
+
+        .member-panel.active {
+            display: block;
+        }
+
+        .member-panel p {
+            margin: 0 0 10px;
+        }
+
+        .member-panel strong {
+            font-weight: 800;
+        }
+
+        .member-panel ul {
+            margin: 0 0 14px 16px;
+            padding: 0;
+        }
+
+        .member-panel li {
+            margin-bottom: 5px;
+        }
+
+        .member-panel h3 {
+            margin: 14px 0 6px;
+            color: #111;
+            font-size: 10.5px;
+            line-height: 1.5;
+            font-weight: 900;
+            letter-spacing: .5px;
+        }
+
+        .member-panel .red {
+            color: #e82719;
+            font-weight: 800;
+        }
+
+    .member-table {
+        width: 315px;
+        max-width: 100%;
+        border-collapse: collapse;
+        margin: 10px 0 18px;
+        background: #fff;
+        font-size: 10px;
+        text-align: center;
+    }
+
+        .member-table th,
+        .member-table td {
+            border: 1px solid #555;
+            padding: 6px 8px;
+            color: #111;
+        }
+
+        .member-table th {
+            font-weight: 900;
+            background: #f8f8f8;
+        }
+
+    .member-note {
+        margin-top: 12px;
+    }
+
+    @@media (max-width: 767px) {
+        .member-layout {
+            grid-template-columns: 1fr;
+        }
+
+        .member-sidebar {
+            width: 100%;
+        }
+
+        .member-menu {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px;
+        }
+
+            .member-menu li {
+                margin-bottom: 0;
+                height: 34px;
+                padding-left: 18px;
+                justify-content: center;
+                text-align: center;
+            }
+
+                .member-menu li::before,
+                .member-menu li::after {
+                    display: none;
+                }
+    }
+
+    @@media (max-width: 480px) {
+        .member-menu {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+<section class="member-page">
+    <div class="member-wrap">
+        <div class="member-layout">
+            <aside class="member-sidebar">
+                <ul class="member-menu">
+                    <li class="active" data-target="member-club">DCINE Movie Club</li>
+                    <li data-target="member-point">Điểm thưởng</li>
+                    <li data-target="member-level">Cấp độ thành viên</li>
+                    <li data-target="member-birthday">Quà tặng sinh nhật</li>
+                </ul>
+            </aside>
+
+            <div class="member-content">
+                <!-- TAB 1 -->
+                <div class="member-panel active" id="member-club">
+                    <p>
+                        Chào mừng bạn đến với chương trình thành viên <strong>AERO Movie Club</strong>
+                        của hệ thống cụm rạp chiếu phim AERO CINE. Với AERO Movie Club,
+                        bạn sẽ nhận được vô vàn ưu đãi đặc biệt và độc quyền dành riêng cho các thành viên.
+                    </p>
+
+                    <h3>1. Cách đăng ký để tham gia AERO Movie Club</h3>
+                    <p>
+                        Bạn có thể đăng ký để trở thành thành viên của AERO Movie Club một cách dễ dàng
+                        và nhanh chóng qua website AERO CINE hoặc đăng ký trực tiếp tại các cụm rạp AERO CINE.
+                    </p>
+
+                    <h3>2. Các cấp độ thành viên của AERO Movie Club</h3>
+                    <p>
+                        AERO Movie Club mang đến 3 cấp độ thành viên:
+                        <strong>Member</strong>, <strong>VIP</strong> và <strong>VVIP</strong>
+                        với nhiều quà tặng và ưu đãi độc quyền.
+                    </p>
+
+                    <h3>3. Các ưu đãi của chương trình thành viên AERO Movie Club</h3>
+                    <p>Khi tham gia vào chương trình AERO Movie Club, bạn sẽ nhận được nhiều ưu đãi:</p>
+
+                    <ul>
+                        <li>Tích lũy điểm khi mua vé và bắp nước.</li>
+                        <li>Quy đổi điểm thưởng thành vé xem phim hoặc combo bắp nước.</li>
+                        <li>Quà tặng sinh nhật cho thành viên AERO Movie Club.</li>
+                        <li>Tham gia các chương trình khuyến mãi và sự kiện dành riêng cho thành viên.</li>
+                    </ul>
+                </div>
+
+                <!-- TAB 2 -->
+                <div class="member-panel" id="member-point">
+                    <h3>1. Cách tích lũy điểm thưởng</h3>
+
+                    <p>
+                        Khi thực hiện bất kỳ giao dịch nào tại quầy vé hoặc quầy bắp nước,
+                        thành viên AERO Movie Club sẽ được tích lũy điểm vào tài khoản của mình.
+                        Điểm thưởng sẽ được dùng để lên hạng thành viên qua mỗi năm cũng như
+                        để quy đổi ra các quà tặng và ưu đãi độc quyền từ AERO CINE.
+                    </p>
+
+                    <table class="member-table">
+                        <thead>
+                            <tr>
+                                <th>Giao dịch</th>
+                                <th>Member</th>
+                                <th>VIP</th>
+                                <th>VVIP</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Tại quầy vé</td>
+                                <td>5%</td>
+                                <td>7%</td>
+                                <td>10%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Tại quầy bắp nước</td>
+                                <td>3%</td>
+                                <td>3%</td>
+                                <td>5%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3>2. Quy đổi điểm thưởng</h3>
+
+                    <p>
+                        Với các điểm thưởng được tích lũy trong tài khoản, thành viên AERO Movie Club
+                        có thể quy đổi ra cash voucher và sử dụng tương đương tiền mặt.
+                    </p>
+
+                    <p>
+                        <strong>1 điểm = 1.000 VNĐ</strong>, có giá trị như tiền mặt, được dùng để mua vé xem phim,
+                        thức uống hoặc combo tương ứng tại AERO CINE.
+                    </p>
+
+                    <h3>3. Lưu ý</h3>
+
+                    <ul>
+                        <li>Điểm thưởng và điểm chi tiêu cho mỗi giao dịch thành công sẽ được ghi nhận vào tài khoản thành viên trong ngày kế tiếp.</li>
+                        <li>Điểm thưởng có thể được sử dụng và quy đổi tại tất cả các cụm rạp thuộc hệ thống AERO CINE.</li>
+                        <li>Điểm thưởng có thời hạn sử dụng là 01 năm.</li>
+                        <li>Các giao dịch sử dụng điểm thưởng sẽ không được tích điểm.</li>
+                        <li>Đối với tài khoản không phát sinh bất kỳ giao dịch nào trong 1 năm liên tục sẽ trở về mức điểm ban đầu.</li>
+                    </ul>
+                </div>
+
+                <!-- TAB 3 -->
+                <div class="member-panel" id="member-level">
+                    <h3>1. Cấp độ AERO Member</h3>
+
+                    <p>
+                        Khi đăng kí tham gia chương trình AERO Movie Club, tất cả các khách hàng
+                        sẽ trở thành thành viên <strong>AERO Member</strong> áp dụng cho khách hàng từ 12 tuổi trở lên.
+                    </p>
+
+                    <p>Với cấp độ AERO Member, các thành viên sẽ nhận được các ưu đãi bao gồm:</p>
+
+                    <ul>
+                        <li>Tích lũy điểm thưởng khi mua vé xem phim và bắp nước.</li>
+                        <li>Quà tặng ngày sinh nhật của thành viên AERO Member.</li>
+                        <li>01 Couple Combo trong 1 phần bắp và 2 ly nước.</li>
+                        <li>Tham gia các chương trình khuyến mãi dành riêng cho thành viên AERO Member.</li>
+                    </ul>
+
+                    <h3>2. Cấp độ AERO VIP</h3>
+
+                    <p>
+                        Khi tài khoản thành viên có tổng chi tiêu từ
+                        <strong>2.000.000 VNĐ đến 3.999.999 VNĐ</strong>,
+                        thành viên sẽ được nâng cấp lên AERO VIP.
+                    </p>
+
+                    <ul>
+                        <li>Tặng tỷ lệ tích lũy điểm thưởng.</li>
+                        <li>04 vé xem phim 2D cho tất cả các ngày trong tuần.</li>
+                        <li>02 vé xem phim tại rạp Cine De Luxe.</li>
+                        <li>Quà tặng sinh nhật của thành viên AERO VIP.</li>
+                        <li>01 Couple Combo trong 1 phần bắp và 2 ly nước.</li>
+                    </ul>
+
+                    <h3>3. Cấp độ AERO VVIP</h3>
+
+                    <p>
+                        Khi tài khoản thành viên có tổng chi tiêu từ
+                        <strong>3.999.999 VNĐ</strong>, thành viên sẽ được nâng cấp lên AERO VVIP.
+                    </p>
+
+                    <ul>
+                        <li>Tặng tỷ lệ tích lũy điểm thưởng cao nhất.</li>
+                        <li>08 vé xem phim 2D cho tất cả các ngày trong tuần.</li>
+                        <li>02 vé xem phim tại rạp Cine De Luxe.</li>
+                        <li>Quà tặng sinh nhật của thành viên AERO VVIP.</li>
+                        <li>02 Couple Combo trong 1 phần bắp và 2 ly nước.</li>
+                    </ul>
+
+                    <h3>Lưu ý</h3>
+
+                    <ul>
+                        <li>Hạng mức trên là hạng mức áp dụng cho năm hiện tại.</li>
+                        <li>Tổng chi tiêu của mỗi thành viên được xét duyệt vào hết ngày 31/12 của năm đó.</li>
+                        <li>Trong vòng 1 năm, nếu thành viên VIP hoặc VVIP có tổng chi tiêu đạt điều kiện, sẽ tiếp tục được giữ hạng tương ứng.</li>
+                        <li>Vé xem phim 2D là quà tặng trong thẻ thành viên, không được áp dụng trong các ngày Lễ, Tết, suất chiếu sớm hoặc phòng chiếu Cine De Luxe.</li>
+                    </ul>
+                </div>
+
+                <!-- TAB 4 -->
+                <div class="member-panel" id="member-birthday">
+                    <p>
+                        Trong tháng sinh nhật, các thành viên của AERO Movie Club sẽ nhận được
+                        các ưu đãi bao gồm:
+                    </p>
+
+                    <ul>
+                        <li><strong>AERO Member:</strong> 01 Couple Combo bao gồm 1 phần bắp và 2 ly nước.</li>
+                        <li><strong>AERO VIP:</strong> 01 Couple Combo bao gồm 1 phần bắp và 2 ly nước và 1 vé xem phim 2D miễn phí.</li>
+                        <li><strong>AERO VVIP:</strong> 01 Couple Combo bao gồm 1 phần bắp và 2 ly nước và 2 vé xem phim 2D miễn phí.</li>
+                    </ul>
+
+                    <h3>Lưu ý</h3>
+
+                    <ul>
+                        <li>Quà tặng sinh nhật có giá trị quy đổi duy nhất trong tháng sinh nhật của thành viên.</li>
+                        <li>Quà tặng sinh nhật chỉ áp dụng cho các thành viên có phát sinh ít nhất 1 giao dịch trước tháng sinh nhật.</li>
+                        <li>Thẻ thành viên phải được tạo trước 72 tiếng và có ít nhất 01 giao dịch trước 48 tiếng trước đổi quà sinh nhật.</li>
+                        <li>Vui lòng xuất trình CCCD tại quầy để đổi quà sinh nhật.</li>
+                        <li>Vé xem phim 2D là quà tặng trong thẻ thành viên, không được áp dụng trong các ngày Lễ, Tết, suất chiếu sớm hoặc phòng chiếu Cine De Luxe.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+@section scripts {
+    <script>
+        $(document).ready(function () {
+            $('.member-menu li').on('click', function () {
+                var target = $(this).data('target');
+
+                $('.member-menu li').removeClass('active');
+                $(this).addClass('active');
+
+                $('.member-panel').removeClass('active');
+                $('#' + target).addClass('active');
+            });
+        });
+    </script>
+}

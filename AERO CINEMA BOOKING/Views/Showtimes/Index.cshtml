@@ -1,0 +1,229 @@
+﻿@{
+    ViewBag.Title = "Lịch chiếu";
+}
+
+<style>
+    .cinema-page {
+        background: #f4f4f4;
+        color: #111;
+        padding: 34px 0 46px;
+        min-height: 620px;
+    }
+
+    .cinema-wrap {
+        width: 88%;
+        max-width: 1040px;
+        margin: 0 auto;
+    }
+
+    .cinema-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 44px 36px;
+    }
+
+    .cinema-card {
+        position: relative;
+        height: 230px;
+        overflow: hidden;
+        background: #111;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, .18);
+        cursor: pointer;
+    }
+
+        .cinema-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .35s;
+        }
+
+        .cinema-card:hover img {
+            transform: scale(1.06);
+            filter: brightness(.9);
+        }
+
+        .cinema-card::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            height: 70%;
+            background: linear-gradient( to top, rgba(0, 0, 0, .92), rgba(0, 0, 0, .45), rgba(0, 0, 0, 0) );
+            z-index: 1;
+        }
+
+    .cinema-info {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 2;
+        padding: 0 14px 14px;
+        color: #fff;
+    }
+
+    .cinema-name {
+        margin: 0 0 4px;
+        color: #fff;
+        font-size: 18px;
+        line-height: 1.2;
+        font-weight: 900;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-shadow: 0 2px 4px rgba(0,0,0,.7);
+    }
+
+    .cinema-address {
+        color: #fff;
+        font-size: 12px;
+        line-height: 1.5;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-shadow: 0 2px 4px rgba(0,0,0,.75);
+    }
+
+    .cinema-hotline {
+        margin-top: 4px;
+        color: #fff;
+        font-size: 12px;
+        line-height: 1.5;
+        font-weight: 900;
+        letter-spacing: 1px;
+        text-shadow: 0 2px 4px rgba(0,0,0,.75);
+    }
+
+    .cinema-link {
+        display: block;
+        color: inherit;
+        text-decoration: none;
+    }
+
+        .cinema-link:hover {
+            color: inherit;
+            text-decoration: none;
+        }
+
+    .cinema-page-title {
+        display: none;
+    }
+
+    @@media (max-width: 991px) {
+        .cinema-grid {
+            grid-template-columns: 1fr;
+            gap: 28px;
+        }
+
+        .cinema-card {
+            height: 250px;
+        }
+    }
+
+    @@media (max-width: 575px) {
+        .cinema-wrap {
+            width: 92%;
+        }
+
+        .cinema-card {
+            height: 220px;
+        }
+
+        .cinema-name {
+            font-size: 16px;
+        }
+
+        .cinema-address,
+        .cinema-hotline {
+            font-size: 11px;
+        }
+    }
+</style>
+
+<section class="cinema-page">
+    <div class="cinema-wrap">
+        <h1 class="cinema-page-title">Lịch chiếu</h1>
+
+        <div class="cinema-grid">
+            <a class="cinema-link" href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-ben-thanh-2" })">
+                <div class="cinema-card">
+                    <img src="https://images.unsplash.com/photo-1585951237318-9ea5e175b891?auto=format&fit=crop&w=900&q=80" alt="AERO CINE Bến Thành" />
+
+                    <div class="cinema-info">
+                        <h2 class="cinema-name">AERO CINE Bến Thành</h2>
+                        <div class="cinema-address">
+                            Số 6, Mạc Đĩnh Chi, Q.1, TP. Hồ Chí Minh
+                        </div>
+                        <div class="cinema-hotline">
+                            Hotline: 086.876.0420
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a class="cinema-link" href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-soc-trang" })">
+                <div class="cinema-card">
+                    <img src="https://images.unsplash.com/photo-1519567241046-7f570eee3ce6?auto=format&fit=crop&w=900&q=80" alt="AERO CINE Sóc Trăng" />
+
+                    <div class="cinema-info">
+                        <h2 class="cinema-name">AERO CINE Sóc Trăng</h2>
+                        <div class="cinema-address">
+                            Tầng 7 Ánh Quang Plaza, 9 Tôn Đức Thắng, Phường 6, Sóc Trăng
+                        </div>
+                        <div class="cinema-hotline">
+                            Hotline: 0299.3895.888
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a class="cinema-link" href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-quy-nhon" })">
+                <div class="cinema-card">
+                    <img src="https://images.unsplash.com/photo-1559583985-c80d8ad9b29f?auto=format&fit=crop&w=900&q=80" alt="AERO CINE Quy Nhơn" />
+
+                    <div class="cinema-info">
+                        <h2 class="cinema-name">AERO CINE Quy Nhơn</h2>
+                        <div class="cinema-address">
+                            312 Phan Bội Châu, Thành phố Quy Nhơn, Tỉnh Bình Định
+                        </div>
+                        <div class="cinema-hotline">
+                            Hotline: 0256 2226666 - 0935803399
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a class="cinema-link" href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-bac-lieu" })">
+                <div class="cinema-card">
+                    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=80" alt="AERO CINE Bạc Liêu" />
+
+                    <div class="cinema-info">
+                        <h2 class="cinema-name">AERO CINE Bạc Liêu</h2>
+                        <div class="cinema-address">
+                            TTTM Plaza Bạc Liêu, số 7A Trần Phú, Phường Bạc Liêu, Tỉnh Cà Mau
+                        </div>
+                        <div class="cinema-hotline">
+                            Hotline: 0947 798 522
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a class="cinema-link" href="@Url.RouteUrl("LichChieuRap", new { slug = "dcine-hong-ngu" })">
+                <div class="cinema-card">
+                    <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=900&q=80" alt="AERO CINE Hồng Ngự" />
+
+                    <div class="cinema-info">
+                        <h2 class="cinema-name">AERO CINE Hồng Ngự</h2>
+                        <div class="cinema-address">
+                            Số 245-247-249, đường Lê Hồng Phong, Khóm 5, Phường Hồng Ngự, Tỉnh Đồng Tháp, Việt Nam
+                        </div>
+                        <div class="cinema-hotline">
+                            Hotline: 078.885.6745
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,36 @@
+﻿@{
+    ViewBag.Title = "Chính sách thanh toán";
+    ViewBag.ActivePage = "ChinhSachThanhToan";
+}
+
+@Html.Partial("_StaticPageCss")
+
+<section class="static-page">
+    <div class="static-wrap">
+        @Html.Partial("_StaticSideMenu")
+
+        <div class="static-content">
+            <h1 class="static-title">Chính Sách Thanh Toán</h1>
+
+            <div class="static-text">
+                <p>
+                    <strong>AERO CINE</strong> hỗ trợ hình thức đặt vé trực tuyến và thanh toán tại quầy.
+                    Sau khi đặt vé thành công, hệ thống sẽ tạo mã vé để khách hàng sử dụng khi đến rạp.
+                </p>
+
+                <p>
+                    Với phiên bản đồ án cơ bản, trạng thái thanh toán có thể bao gồm:
+                    <strong>Chưa thanh toán</strong>, <strong>Đã thanh toán</strong>,
+                    <strong>Thanh toán thất bại</strong> hoặc <strong>Đã hoàn tiền</strong>.
+                </p>
+
+                <ul>
+                    <li>Khách hàng kiểm tra kỹ thông tin phim, suất chiếu, phòng chiếu và ghế trước khi xác nhận.</li>
+                    <li>Vé ở trạng thái chưa thanh toán có thể được xác nhận thanh toán bởi quản trị viên.</li>
+                    <li>Vé đã quá giờ chiếu không được hủy.</li>
+                    <li>Việc hoàn tiền chỉ áp dụng khi rạp có chính sách hỗ trợ phù hợp.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>

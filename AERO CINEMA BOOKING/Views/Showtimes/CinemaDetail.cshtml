@@ -1,0 +1,622 @@
+﻿@{
+    ViewBag.Title = "Lịch chiếu rạp";
+    dynamic cinema = ViewBag.Cinema;
+}
+
+<style>
+    .schedule-page {
+        background: #f4f4f4;
+        color: #111;
+        padding: 22px 0 42px;
+        min-height: 700px;
+        letter-spacing: 1.2px;
+    }
+
+    .schedule-wrap {
+        width: 88%;
+        max-width: 1040px;
+        margin: 0 auto;
+    }
+
+    .cinema-header-box {
+        background: #29292d;
+        color: #fff;
+        text-align: center;
+        padding: 12px 20px 14px;
+        margin-bottom: 18px;
+    }
+
+        .cinema-header-box h1 {
+            margin: 0 0 4px;
+            font-size: 22px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        .cinema-header-box .hotline {
+            font-size: 13px;
+            font-weight: 800;
+            margin-bottom: 4px;
+        }
+
+        .cinema-header-box .address {
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+    /* DATE TABS */
+
+    .date-tabs-wrapper {
+        display: grid;
+        grid-template-columns: 24px 1fr 24px;
+        align-items: stretch;
+        gap: 0;
+        margin-bottom: 6px;
+    }
+
+    .date-tabs {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        overflow: hidden;
+        border-left: 1px solid #fff;
+    }
+
+    .date-tab {
+        height: 54px;
+        background: #3b3b40;
+        color: #fff;
+        border: 0;
+        border-right: 1px solid #fff;
+        outline: none;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        line-height: 1.35;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 1px;
+        transition: .2s;
+    }
+
+        .date-tab span {
+            display: block;
+        }
+
+        .date-tab strong {
+            display: block;
+            font-size: 12px;
+            font-weight: 900;
+        }
+
+        .date-tab:hover,
+        .date-tab.active {
+            background: #e82719;
+            color: #fff;
+        }
+
+    .date-nav-btn {
+        height: 54px;
+        border: 0;
+        outline: none;
+        background: #3b3b40;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 900;
+        cursor: pointer;
+        transition: .2s;
+    }
+
+        .date-nav-btn:hover {
+            background: #e82719;
+        }
+
+    .date-scroll {
+        height: 14px;
+        display: block;
+        margin-bottom: 22px;
+        padding: 0 24px;
+    }
+
+    .scroll-bar {
+        height: 10px;
+        background: #d8d8d8;
+        border-radius: 10px;
+        position: relative;
+        overflow: hidden;
+    }
+
+        .scroll-bar span {
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 10px;
+            width: 16.66%;
+            background: #8d8d8d;
+            border-radius: 10px;
+            transition: .25s;
+        }
+
+    .empty-schedule {
+        background: #fff;
+        border: 1px solid #ddd;
+        color: #555;
+        padding: 28px;
+        text-align: center;
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+    }
+
+    /* MOVIE CARD */
+
+    .movie-schedule-card {
+        display: grid;
+        grid-template-columns: 180px 1fr;
+        gap: 18px;
+        background: #fff;
+        border: 1px solid #ddd;
+        margin-bottom: 22px;
+        padding: 0;
+        min-height: 260px;
+    }
+
+    .movie-poster {
+        width: 180px;
+        height: 260px;
+        position: relative;
+        overflow: hidden;
+        background: #111;
+    }
+
+        .movie-poster img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+    .movie-age {
+        position: absolute;
+        top: 8px;
+        right: 8px;
+        background: #ffe53d;
+        color: #000;
+        min-width: 34px;
+        height: 30px;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+        font-weight: 900;
+    }
+
+    .movie-info {
+        padding: 34px 16px 18px 0;
+    }
+
+    .movie-name {
+        margin: 0 0 28px;
+        color: #222;
+        font-size: 15px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+    .movie-meta {
+        color: #777;
+        font-size: 12px;
+        line-height: 1.8;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .format-tag {
+        display: inline-flex;
+        background: #d85252;
+        color: #fff;
+        padding: 4px 12px;
+        font-size: 12px;
+        font-weight: 800;
+        margin-bottom: 8px;
+    }
+
+    .time-row {
+        border-top: 1px solid #ddd;
+        padding-top: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .time-btn {
+        min-width: 48px;
+        height: 28px;
+        background: #d85252;
+        color: #fff;
+        border: 0;
+        padding: 0 10px;
+        font-size: 12px;
+        font-weight: 800;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: .2s;
+    }
+
+        .time-btn:hover {
+            background: #bf160d;
+            color: #fff;
+        }
+
+    @@media (max-width: 991px) {
+        .date-tabs {
+            overflow-x: auto;
+            display: flex;
+        }
+
+        .date-tab {
+            min-width: 135px;
+            flex: 0 0 135px;
+        }
+
+        .movie-schedule-card {
+            grid-template-columns: 150px 1fr;
+        }
+
+        .movie-poster {
+            width: 150px;
+            height: 230px;
+        }
+    }
+
+    @@media (max-width: 575px) {
+        .schedule-wrap {
+            width: 92%;
+        }
+
+        .date-tabs-wrapper {
+            grid-template-columns: 22px 1fr 22px;
+        }
+
+        .date-tab {
+            min-width: 125px;
+            height: 50px;
+            font-size: 11px;
+        }
+
+        .date-nav-btn {
+            height: 50px;
+            font-size: 13px;
+        }
+
+        .movie-schedule-card {
+            grid-template-columns: 1fr;
+        }
+
+        .movie-poster {
+            width: 100%;
+            height: 420px;
+        }
+
+        .movie-info {
+            padding: 20px;
+        }
+    }
+</style>
+
+<section class="schedule-page">
+    <div class="schedule-wrap">
+        <div class="cinema-header-box">
+            <h1>@cinema.Name</h1>
+            <div class="hotline">@cinema.Hotline</div>
+            <div class="address">@cinema.Address</div>
+        </div>
+
+        <div class="date-tabs-wrapper">
+            <button type="button" class="date-nav-btn" id="prevDateBtn">◀</button>
+
+            <div class="date-tabs" id="dateTabs">
+                <button type="button" class="date-tab active" data-date="2026-05-19">
+                    <span>Thứ Ba</span>
+                    <strong>19/05/2026</strong>
+                </button>
+
+                <button type="button" class="date-tab" data-date="2026-05-20">
+                    <span>Thứ Tư</span>
+                    <strong>20/05/2026</strong>
+                </button>
+
+                <button type="button" class="date-tab" data-date="2026-05-21">
+                    <span>Thứ Năm</span>
+                    <strong>21/05/2026</strong>
+                </button>
+
+                <button type="button" class="date-tab" data-date="2026-05-22">
+                    <span>Thứ Sáu</span>
+                    <strong>22/05/2026</strong>
+                </button>
+
+                <button type="button" class="date-tab" data-date="2026-05-23">
+                    <span>Thứ Bảy</span>
+                    <strong>23/05/2026</strong>
+                </button>
+
+                <button type="button" class="date-tab" data-date="2026-05-24">
+                    <span>Chủ Nhật</span>
+                    <strong>24/05/2026</strong>
+                </button>
+            </div>
+
+            <button type="button" class="date-nav-btn" id="nextDateBtn">▶</button>
+        </div>
+
+        <div class="date-scroll">
+            <div class="scroll-bar">
+                <span id="dateScrollThumb"></span>
+            </div>
+        </div>
+
+        <div id="emptySchedule" class="empty-schedule" style="display:none;">
+            Hiện chưa có suất chiếu cho ngày này.
+        </div>
+
+        <!-- Ngày 19/05/2026 -->
+        <div class="movie-schedule-card movie-day" data-date="2026-05-19">
+            <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=700&q=80" alt="Một thời ta đã yêu" />
+                <div class="movie-age">T16</div>
+            </div>
+
+            <div class="movie-info">
+                <h2 class="movie-name">Một thời ta đã yêu</h2>
+
+                <div class="movie-meta">
+                    Tình Cảm, Tâm Lý
+                </div>
+
+                <div class="movie-meta">
+                    Đạo Diễn: Nguyễn Xuân Nghĩa<br />
+                    Diễn Viên: Quốc Trường, Quốc Huy, Quỳnh Thy, NSND Lê Khanh, NSƯT Thành Lộc
+                </div>
+
+                <div class="format-tag">Lồng Tiếng</div>
+
+                <div class="time-row">
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 1 })" class="time-btn">11:55</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 2 })" class="time-btn">16:15</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 3 })" class="time-btn">20:35</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-schedule-card movie-day" data-date="2026-05-19">
+            <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=80" alt="Mother Mary" />
+                <div class="movie-age">T18</div>
+            </div>
+
+            <div class="movie-info">
+                <h2 class="movie-name">Mother Mary: Hào quang đơn độc</h2>
+
+                <div class="movie-meta">
+                    Âm nhạc, Tâm Lý
+                </div>
+
+                <div class="movie-meta">
+                    Đạo Diễn: David Lowery<br />
+                    Diễn Viên: Anne Hathaway, Michaela Coel, Hunter Schafer
+                </div>
+
+                <div class="format-tag">2D</div>
+
+                <div class="time-row">
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 4 })" class="time-btn">11:40</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 5 })" class="time-btn">20:20</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ngày 20/05/2026 -->
+        <div class="movie-schedule-card movie-day" data-date="2026-05-20" style="display:none;">
+            <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=700&q=80" alt="Tạm biệt Gohan" />
+                <div class="movie-age">K</div>
+            </div>
+
+            <div class="movie-info">
+                <h2 class="movie-name">Tạm biệt Gohan</h2>
+
+                <div class="movie-meta">
+                    Gia đình
+                </div>
+
+                <div class="movie-meta">
+                    Đạo Diễn: Chayanop Boonprakob<br />
+                    Diễn Viên: Yasushi Kitajima, Poe Mamhe Thar, Jinjett Wattanasin
+                </div>
+
+                <div class="format-tag">2D</div>
+
+                <div class="time-row">
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 6 })" class="time-btn">12:15</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 7 })" class="time-btn">18:00</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 8 })" class="time-btn">21:30</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ngày 21/05/2026 -->
+        <div class="movie-schedule-card movie-day" data-date="2026-05-21" style="display:none;">
+            <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=80" alt="Doraemon" />
+                <div class="movie-age">P</div>
+            </div>
+
+            <div class="movie-info">
+                <h2 class="movie-name">Doraemon: Nobita và chuyến phiêu lưu</h2>
+
+                <div class="movie-meta">
+                    Hoạt Hình, Phiêu Lưu
+                </div>
+
+                <div class="movie-meta">
+                    Đạo Diễn: Fujiko F. Fujio<br />
+                    Diễn Viên: Doraemon, Nobita, Shizuka, Suneo, Jaian
+                </div>
+
+                <div class="format-tag">Lồng Tiếng</div>
+
+                <div class="time-row">
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 9 })" class="time-btn">09:30</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 10 })" class="time-btn">14:10</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 11 })" class="time-btn">19:45</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ngày 22/05/2026 -->
+        <div class="movie-schedule-card movie-day" data-date="2026-05-22" style="display:none;">
+            <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=80" alt="Mother Mary" />
+                <div class="movie-age">T18</div>
+            </div>
+
+            <div class="movie-info">
+                <h2 class="movie-name">Mother Mary: Hào quang đơn độc</h2>
+
+                <div class="movie-meta">
+                    Âm nhạc, Tâm Lý
+                </div>
+
+                <div class="movie-meta">
+                    Đạo Diễn: David Lowery<br />
+                    Diễn Viên: Anne Hathaway, Michaela Coel, Hunter Schafer
+                </div>
+
+                <div class="format-tag">2D</div>
+
+                <div class="time-row">
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 12 })" class="time-btn">10:20</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 13 })" class="time-btn">15:35</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 14 })" class="time-btn">21:10</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ngày 23/05/2026 -->
+        <div class="movie-schedule-card movie-day" data-date="2026-05-23" style="display:none;">
+            <div class="movie-poster">
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="Biệt đội điện ảnh" />
+                <div class="movie-age">T13</div>
+            </div>
+
+            <div class="movie-info">
+                <h2 class="movie-name">Biệt đội điện ảnh</h2>
+
+                <div class="movie-meta">
+                    Hành Động, Hài
+                </div>
+
+                <div class="movie-meta">
+                    Đạo Diễn: AERO Studio<br />
+                    Diễn Viên: Nguyễn An, Trần Minh, Lê Hoàng
+                </div>
+
+                <div class="format-tag">2D</div>
+
+                <div class="time-row">
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 15 })" class="time-btn">08:45</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 16 })" class="time-btn">13:20</a>
+                    <a href="@Url.Action("SelectSeats", "Bookings", new { showtimeId = 17 })" class="time-btn">18:50</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ngày 24/05/2026 cố ý để trống để test empty schedule -->
+    </div>
+</section>
+
+@section scripts {
+    <script>
+        $(document).ready(function () {
+            var $tabs = $('.date-tab');
+            var $movies = $('.movie-day');
+            var $empty = $('#emptySchedule');
+            var $thumb = $('#dateScrollThumb');
+
+            function activateDate(index) {
+                if (index < 0) {
+                    index = 0;
+                }
+
+                if (index >= $tabs.length) {
+                    index = $tabs.length - 1;
+                }
+
+                var $activeTab = $tabs.eq(index);
+                var selectedDate = $activeTab.data('date');
+
+                $tabs.removeClass('active');
+                $activeTab.addClass('active');
+
+                var visibleCount = 0;
+
+                $movies.each(function () {
+                    var $movie = $(this);
+
+                    if ($movie.data('date') === selectedDate) {
+                        $movie.show();
+                        visibleCount++;
+                    } else {
+                        $movie.hide();
+                    }
+                });
+
+                if (visibleCount === 0) {
+                    $empty.show();
+                } else {
+                    $empty.hide();
+                }
+
+                var thumbWidth = 100 / $tabs.length;
+                var left = thumbWidth * index;
+
+                $thumb.css({
+                    width: thumbWidth + '%',
+                    left: left + '%'
+                });
+
+                var tabElement = $activeTab.get(0);
+
+                if (tabElement && tabElement.scrollIntoView) {
+                    tabElement.scrollIntoView({
+                        behavior: 'smooth',
+                        inline: 'center',
+                        block: 'nearest'
+                    });
+                }
+            }
+
+            $tabs.on('click', function () {
+                var index = $tabs.index(this);
+                activateDate(index);
+            });
+
+            $('#prevDateBtn').on('click', function () {
+                var currentIndex = $tabs.index($('.date-tab.active'));
+                activateDate(currentIndex - 1);
+            });
+
+            $('#nextDateBtn').on('click', function () {
+                var currentIndex = $tabs.index($('.date-tab.active'));
+                activateDate(currentIndex + 1);
+            });
+
+            activateDate(0);
+        });
+    </script>
+}
